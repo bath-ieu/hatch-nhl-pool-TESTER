@@ -1,6 +1,6 @@
 {
   "season": "20262027",
-  "updated_at": "2026-11-30T08:13:41.615968+00:00",
+  "updated_at": "2026-11-30T14:08:58.792486+00:00",
   "chart_dates": [
     "16 Oct",
     "23 Oct",
@@ -3312,7 +3312,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8478397,
@@ -3526,9 +3526,9 @@
       ],
       "trades": [],
       "rank": 9,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 90,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 88,
       "history": [
         316,
         431,
@@ -3916,8 +3916,8 @@
       ],
       "trades": [],
       "rank": 10,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 63,
       "history": [
         292,
@@ -4534,7 +4534,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8471214,
@@ -4696,9 +4696,9 @@
       ],
       "trades": [],
       "rank": 12,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 53,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 50,
       "history": [
         320,
         437,
@@ -5086,8 +5086,8 @@
       ],
       "trades": [],
       "rank": 13,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 66,
       "history": [
         329,
@@ -8824,7 +8824,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8480014,
@@ -8986,9 +8986,9 @@
       ],
       "trades": [],
       "rank": 23,
-      "rank_change": 4,
-      "trend": "up",
-      "pts_last3": 74,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 71,
       "history": [
         300,
         434,
@@ -9376,8 +9376,8 @@
       ],
       "trades": [],
       "rank": 24,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 61,
       "history": [
         301,
@@ -9448,7 +9448,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8478398,
@@ -9474,7 +9474,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8485366,
@@ -9766,9 +9766,9 @@
       ],
       "trades": [],
       "rank": 25,
-      "rank_change": 3,
-      "trend": "up",
-      "pts_last3": 68,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 65,
       "history": [
         315,
         446,
@@ -10156,8 +10156,8 @@
       ],
       "trades": [],
       "rank": 26,
-      "rank_change": -2,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 68,
       "history": [
         294,
@@ -10546,8 +10546,8 @@
       ],
       "trades": [],
       "rank": 27,
-      "rank_change": -2,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 70,
       "history": [
         310,
@@ -10936,8 +10936,8 @@
       ],
       "trades": [],
       "rank": 28,
-      "rank_change": -2,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 71,
       "history": [
         309,
@@ -11814,7 +11814,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8485366,
@@ -12108,7 +12108,7 @@
       "rank": 31,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 59,
+      "pts_last3": 58,
       "history": [
         312,
         450,
@@ -12594,7 +12594,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8474600,
@@ -12888,7 +12888,7 @@
       "rank": 33,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 74,
+      "pts_last3": 73,
       "history": [
         296,
         438,
@@ -13894,7 +13894,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8475754,
@@ -14058,7 +14058,7 @@
       "rank": 36,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 73,
+      "pts_last3": 70,
       "history": [
         337,
         444,
@@ -14908,7 +14908,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8481540,
@@ -15226,9 +15226,9 @@
       ],
       "trades": [],
       "rank": 39,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 67,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 65,
       "history": [
         281,
         395,
@@ -15616,8 +15616,8 @@
       ],
       "trades": [],
       "rank": 40,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 58,
       "history": [
         275,
@@ -17014,7 +17014,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8474564,
@@ -17176,9 +17176,9 @@
       ],
       "trades": [],
       "rank": 44,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 64,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 61,
       "history": [
         322,
         435,
@@ -17566,8 +17566,8 @@
       ],
       "trades": [],
       "rank": 45,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 71,
       "history": [
         290,
@@ -17951,14 +17951,14 @@
           "reg_wins": 8,
           "ot_wins": 3,
           "ot_losses": 2,
-          "pts_last": 3
+          "pts_last": 0
         }
       ],
       "trades": [],
       "rank": 46,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 71,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 68,
       "history": [
         271,
         386,
@@ -18054,7 +18054,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -18346,9 +18346,9 @@
       ],
       "trades": [],
       "rank": 47,
-      "rank_change": -1,
-      "trend": "down",
-      "pts_last3": 71,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 70,
       "history": [
         293,
         426,
@@ -18522,7 +18522,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8478038,
@@ -18736,9 +18736,9 @@
       ],
       "trades": [],
       "rank": 48,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 76,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 74,
       "history": [
         298,
         404,
@@ -19126,8 +19126,8 @@
       ],
       "trades": [],
       "rank": 49,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 58,
       "history": [
         272,
@@ -19614,7 +19614,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8474600,
@@ -19906,9 +19906,9 @@
       ],
       "trades": [],
       "rank": 51,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 66,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 65,
       "history": [
         297,
         415,
@@ -20296,8 +20296,8 @@
       ],
       "trades": [],
       "rank": 52,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 42,
       "history": [
         309,
@@ -20394,7 +20394,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -20688,7 +20688,7 @@
       "rank": 53,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 64,
+      "pts_last3": 63,
       "history": [
         293,
         445,
@@ -20914,7 +20914,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8475754,
@@ -21076,9 +21076,9 @@
       ],
       "trades": [],
       "rank": 54,
-      "rank_change": 2,
-      "trend": "up",
-      "pts_last3": 87,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 84,
       "history": [
         297,
         408,
@@ -21466,8 +21466,8 @@
       ],
       "trades": [],
       "rank": 55,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 57,
       "history": [
         291,
@@ -21856,8 +21856,8 @@
       ],
       "trades": [],
       "rank": 56,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 50,
       "history": [
         296,
@@ -21954,7 +21954,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -22248,7 +22248,7 @@
       "rank": 57,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 64,
+      "pts_last3": 63,
       "history": [
         302,
         434,
@@ -22344,7 +22344,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -22474,7 +22474,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8476462,
@@ -22636,9 +22636,9 @@
       ],
       "trades": [],
       "rank": 58,
-      "rank_change": 3,
-      "trend": "up",
-      "pts_last3": 73,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 69,
       "history": [
         289,
         411,
@@ -23026,8 +23026,8 @@
       ],
       "trades": [],
       "rank": 59,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 59,
       "history": [
         317,
@@ -23416,8 +23416,8 @@
       ],
       "trades": [],
       "rank": 60,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 71,
       "history": [
         338,
@@ -23806,8 +23806,8 @@
       ],
       "trades": [],
       "rank": 61,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 48,
       "history": [
         300,
@@ -23982,7 +23982,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8478397,
@@ -24198,7 +24198,7 @@
       "rank": 62,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 69,
+      "pts_last3": 67,
       "history": [
         294,
         390,
@@ -24294,7 +24294,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -24588,7 +24588,7 @@
       "rank": 63,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 65,
+      "pts_last3": 64,
       "history": [
         289,
         420,
@@ -26608,7 +26608,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8481557,
@@ -26926,9 +26926,9 @@
       ],
       "trades": [],
       "rank": 69,
-      "rank_change": 2,
-      "trend": "up",
-      "pts_last3": 63,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 61,
       "history": [
         291,
         398,
@@ -27316,8 +27316,8 @@
       ],
       "trades": [],
       "rank": 70,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 44,
       "history": [
         296,
@@ -27706,8 +27706,8 @@
       ],
       "trades": [],
       "rank": 71,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 61,
       "history": [
         298,
@@ -28324,7 +28324,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8476462,
@@ -28363,7 +28363,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8475168,
@@ -28486,9 +28486,9 @@
       ],
       "trades": [],
       "rank": 73,
-      "rank_change": 4,
-      "trend": "up",
-      "pts_last3": 68,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 64,
       "history": [
         311,
         379,
@@ -28584,7 +28584,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8485366,
@@ -28878,7 +28878,7 @@
       "rank": 74,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 48,
+      "pts_last3": 47,
       "history": [
         302,
         429,
@@ -29266,8 +29266,8 @@
       ],
       "trades": [],
       "rank": 75,
-      "rank_change": -2,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 69,
       "history": [
         298,
@@ -29364,7 +29364,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478403,
@@ -29658,7 +29658,7 @@
       "rank": 76,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 59,
+      "pts_last3": 58,
       "history": [
         317,
         439,
@@ -29754,7 +29754,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8485366,
@@ -29884,7 +29884,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8475754,
@@ -30046,9 +30046,9 @@
       ],
       "trades": [],
       "rank": 77,
-      "rank_change": 2,
-      "trend": "up",
-      "pts_last3": 79,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 75,
       "history": [
         267,
         414,
@@ -30436,8 +30436,8 @@
       ],
       "trades": [],
       "rank": 78,
-      "rank_change": -3,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 61,
       "history": [
         293,
@@ -30534,7 +30534,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -30826,9 +30826,9 @@
       ],
       "trades": [],
       "rank": 79,
-      "rank_change": -1,
-      "trend": "down",
-      "pts_last3": 67,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 66,
       "history": [
         303,
         425,
@@ -32874,7 +32874,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8485366,
@@ -33043,7 +33043,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8482730,
@@ -33168,7 +33168,7 @@
       "rank": 85,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 73,
+      "pts_last3": 71,
       "history": [
         305,
         433,
@@ -33394,7 +33394,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8474564,
@@ -33558,7 +33558,7 @@
       "rank": 86,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 59,
+      "pts_last3": 56,
       "history": [
         264,
         382,
@@ -35093,7 +35093,7 @@
           "reg_wins": 12,
           "ot_wins": 4,
           "ot_losses": 1,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "name": "New Jersey Devils",
@@ -35116,9 +35116,9 @@
       ],
       "trades": [],
       "rank": 90,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 56,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 54,
       "history": [
         297,
         429,
@@ -35188,7 +35188,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8481540,
@@ -35383,7 +35383,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8482730,
@@ -35506,9 +35506,9 @@
       ],
       "trades": [],
       "rank": 91,
-      "rank_change": 2,
-      "trend": "up",
-      "pts_last3": 71,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 68,
       "history": [
         291,
         415,
@@ -35896,8 +35896,8 @@
       ],
       "trades": [],
       "rank": 92,
-      "rank_change": -2,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 43,
       "history": [
         286,
@@ -35994,7 +35994,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -36286,9 +36286,9 @@
       ],
       "trades": [],
       "rank": 93,
-      "rank_change": -1,
-      "trend": "down",
-      "pts_last3": 65,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 64,
       "history": [
         275,
         409,
@@ -36384,7 +36384,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -36678,7 +36678,7 @@
       "rank": 94,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 96,
+      "pts_last3": 95,
       "history": [
         290,
         402,
@@ -36852,7 +36852,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8478038,
@@ -37066,9 +37066,9 @@
       ],
       "trades": [],
       "rank": 95,
-      "rank_change": 2,
-      "trend": "up",
-      "pts_last3": 67,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 65,
       "history": [
         286,
         384,
@@ -37164,7 +37164,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8474600,
@@ -37458,7 +37458,7 @@
       "rank": 96,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 84,
+      "pts_last3": 83,
       "history": [
         301,
         407,
@@ -37846,8 +37846,8 @@
       ],
       "trades": [],
       "rank": 97,
-      "rank_change": -2,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 82,
       "history": [
         267,
@@ -38334,7 +38334,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -38628,7 +38628,7 @@
       "rank": 99,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 61,
+      "pts_last3": 60,
       "history": [
         291,
         409,
@@ -41064,7 +41064,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8485366,
@@ -41194,7 +41194,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8480014,
@@ -41356,9 +41356,9 @@
       ],
       "trades": [],
       "rank": 106,
-      "rank_change": 4,
-      "trend": "up",
-      "pts_last3": 66,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 62,
       "history": [
         271,
         391,
@@ -41746,8 +41746,8 @@
       ],
       "trades": [],
       "rank": 107,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 69,
       "history": [
         264,
@@ -42136,8 +42136,8 @@
       ],
       "trades": [],
       "rank": 108,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 54,
       "history": [
         288,
@@ -42234,7 +42234,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -42526,9 +42526,9 @@
       ],
       "trades": [],
       "rank": 109,
-      "rank_change": -1,
-      "trend": "down",
-      "pts_last3": 63,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 62,
       "history": [
         290,
         415,
@@ -42916,8 +42916,8 @@
       ],
       "trades": [],
       "rank": 110,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 72,
       "history": [
         277,
@@ -43144,7 +43144,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8474564,
@@ -43306,9 +43306,9 @@
       ],
       "trades": [],
       "rank": 111,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 83,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 80,
       "history": [
         283,
         387,
@@ -43404,7 +43404,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -43696,9 +43696,9 @@
       ],
       "trades": [],
       "rank": 112,
-      "rank_change": -1,
-      "trend": "down",
-      "pts_last3": 68,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 67,
       "history": [
         277,
         418,
@@ -43794,7 +43794,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -44088,7 +44088,7 @@
       "rank": 113,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 61,
+      "pts_last3": 60,
       "history": [
         289,
         414,
@@ -44184,7 +44184,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -44476,9 +44476,9 @@
       ],
       "trades": [],
       "rank": 114,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 61,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 60,
       "history": [
         286,
         415,
@@ -44866,8 +44866,8 @@
       ],
       "trades": [],
       "rank": 115,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 62,
       "history": [
         261,
@@ -45523,7 +45523,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8482730,
@@ -45648,7 +45648,7 @@
       "rank": 117,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 48,
+      "pts_last3": 47,
       "history": [
         273,
         379,
@@ -45822,7 +45822,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8478397,
@@ -46036,9 +46036,9 @@
       ],
       "trades": [],
       "rank": 118,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 54,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 52,
       "history": [
         269,
         403,
@@ -46303,7 +46303,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478010,
@@ -46426,9 +46426,9 @@
       ],
       "trades": [],
       "rank": 119,
-      "rank_change": -1,
-      "trend": "down",
-      "pts_last3": 60,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 59,
       "history": [
         297,
         408,
@@ -46914,7 +46914,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -47208,7 +47208,7 @@
       "rank": 121,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 64,
+      "pts_last3": 63,
       "history": [
         268,
         403,
@@ -48058,7 +48058,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8481540,
@@ -48376,9 +48376,9 @@
       ],
       "trades": [],
       "rank": 124,
-      "rank_change": 2,
-      "trend": "up",
-      "pts_last3": 65,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 63,
       "history": [
         247,
         366,
@@ -48766,8 +48766,8 @@
       ],
       "trades": [],
       "rank": 125,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 63,
       "history": [
         282,
@@ -49151,14 +49151,14 @@
           "reg_wins": 3,
           "ot_wins": 3,
           "ot_losses": 2,
-          "pts_last": 1
+          "pts_last": 0
         }
       ],
       "trades": [],
       "rank": 126,
-      "rank_change": -1,
-      "trend": "down",
-      "pts_last3": 62,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 61,
       "history": [
         286,
         389,
@@ -49384,7 +49384,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8474564,
@@ -49548,7 +49548,7 @@
       "rank": 127,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 56,
+      "pts_last3": 53,
       "history": [
         303,
         406,
@@ -50164,7 +50164,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8475754,
@@ -50326,9 +50326,9 @@
       ],
       "trades": [],
       "rank": 129,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 83,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 80,
       "history": [
         267,
         387,
@@ -50716,8 +50716,8 @@
       ],
       "trades": [],
       "rank": 130,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 55,
       "history": [
         286,
@@ -50892,7 +50892,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8478397,
@@ -51106,9 +51106,9 @@
       ],
       "trades": [],
       "rank": 131,
-      "rank_change": 2,
-      "trend": "up",
-      "pts_last3": 64,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 62,
       "history": [
         281,
         373,
@@ -51496,8 +51496,8 @@
       ],
       "trades": [],
       "rank": 132,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 44,
       "history": [
         273,
@@ -51886,8 +51886,8 @@
       ],
       "trades": [],
       "rank": 133,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 49,
       "history": [
         300,
@@ -51984,7 +51984,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -52278,7 +52278,7 @@
       "rank": 134,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 60,
+      "pts_last3": 59,
       "history": [
         281,
         395,
@@ -52452,7 +52452,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8478397,
@@ -52668,7 +52668,7 @@
       "rank": 135,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 81,
+      "pts_last3": 79,
       "history": [
         259,
         386,
@@ -52764,7 +52764,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -53058,7 +53058,7 @@
       "rank": 136,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 58,
+      "pts_last3": 57,
       "history": [
         292,
         391,
@@ -53232,7 +53232,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8471215,
@@ -53423,7 +53423,7 @@
           "reg_wins": 12,
           "ot_wins": 4,
           "ot_losses": 1,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "name": "Los Angeles Kings",
@@ -53446,9 +53446,9 @@
       ],
       "trades": [],
       "rank": 137,
-      "rank_change": 3,
-      "trend": "up",
-      "pts_last3": 51,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 47,
       "history": [
         271,
         383,
@@ -53836,8 +53836,8 @@
       ],
       "trades": [],
       "rank": 138,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 52,
       "history": [
         276,
@@ -54226,8 +54226,8 @@
       ],
       "trades": [],
       "rank": 139,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 52,
       "history": [
         268,
@@ -54616,8 +54616,8 @@
       ],
       "trades": [],
       "rank": 140,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 69,
       "history": [
         241,
@@ -55078,7 +55078,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8478398,
@@ -55273,7 +55273,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8482730,
@@ -55398,7 +55398,7 @@
       "rank": 142,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 66,
+      "pts_last3": 63,
       "history": [
         306,
         411,
@@ -55663,7 +55663,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8476875,
@@ -55786,9 +55786,9 @@
       ],
       "trades": [],
       "rank": 143,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 38,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 37,
       "history": [
         257,
         372,
@@ -56176,8 +56176,8 @@
       ],
       "trades": [],
       "rank": 144,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 52,
       "history": [
         286,
@@ -56664,7 +56664,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -56958,7 +56958,7 @@
       "rank": 146,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 59,
+      "pts_last3": 58,
       "history": [
         249,
         371,
@@ -57184,7 +57184,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8474564,
@@ -57346,9 +57346,9 @@
       ],
       "trades": [],
       "rank": 147,
-      "rank_change": 2,
-      "trend": "up",
-      "pts_last3": 42,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 39,
       "history": [
         280,
         385,
@@ -57444,7 +57444,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8478420,
@@ -57738,7 +57738,7 @@
       "rank": 148,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 65,
+      "pts_last3": 64,
       "history": [
         249,
         357,
@@ -58126,8 +58126,8 @@
       ],
       "trades": [],
       "rank": 149,
-      "rank_change": -2,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 51,
       "history": [
         259,
@@ -59524,7 +59524,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8475754,
@@ -59686,9 +59686,9 @@
       ],
       "trades": [],
       "rank": 153,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 69,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 66,
       "history": [
         254,
         355,
@@ -59914,7 +59914,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8476462,
@@ -60076,9 +60076,9 @@
       ],
       "trades": [],
       "rank": 154,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 58,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 55,
       "history": [
         282,
         406,
@@ -60466,8 +60466,8 @@
       ],
       "trades": [],
       "rank": 155,
-      "rank_change": -2,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 49,
       "history": [
         282,
@@ -60694,7 +60694,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8471214,
@@ -60858,7 +60858,7 @@
       "rank": 156,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 58,
+      "pts_last3": 55,
       "history": [
         300,
         400,
@@ -61422,7 +61422,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8477946,
@@ -61636,9 +61636,9 @@
       ],
       "trades": [],
       "rank": 158,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 54,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 52,
       "history": [
         272,
         363,
@@ -62026,8 +62026,8 @@
       ],
       "trades": [],
       "rank": 159,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 50,
       "history": [
         278,
@@ -62254,7 +62254,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 3
+          "pts_last": 0
         },
         {
           "id": 8474564,
@@ -62393,7 +62393,7 @@
           "reg_wins": 12,
           "ot_wins": 4,
           "ot_losses": 1,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "name": "Philadelphia Flyers",
@@ -62416,9 +62416,9 @@
       ],
       "trades": [],
       "rank": 160,
-      "rank_change": 3,
-      "trend": "up",
-      "pts_last3": 52,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 47,
       "history": [
         268,
         381,
@@ -62806,8 +62806,8 @@
       ],
       "trades": [],
       "rank": 161,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 57,
       "history": [
         269,
@@ -62904,7 +62904,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8485366,
@@ -63198,7 +63198,7 @@
       "rank": 162,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 60,
+      "pts_last3": 59,
       "history": [
         242,
         353,
@@ -63586,8 +63586,8 @@
       ],
       "trades": [],
       "rank": 163,
-      "rank_change": -2,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 57,
       "history": [
         254,
@@ -64343,7 +64343,7 @@
           "reg_wins": 12,
           "ot_wins": 4,
           "ot_losses": 1,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "name": "Pittsburgh Penguins",
@@ -64368,7 +64368,7 @@
       "rank": 165,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 60,
+      "pts_last3": 58,
       "history": [
         225,
         338,
@@ -64733,7 +64733,7 @@
           "reg_wins": 12,
           "ot_wins": 4,
           "ot_losses": 1,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "name": "Los Angeles Kings",
@@ -64758,7 +64758,7 @@
       "rank": 166,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 50,
+      "pts_last3": 48,
       "history": [
         248,
         361,
@@ -64828,7 +64828,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8481540,
@@ -64932,7 +64932,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8477946,
@@ -65146,9 +65146,9 @@
       ],
       "trades": [],
       "rank": 167,
-      "rank_change": 1,
-      "trend": "up",
-      "pts_last3": 58,
+      "rank_change": 0,
+      "trend": "same",
+      "pts_last3": 54,
       "history": [
         229,
         343,
@@ -65536,8 +65536,8 @@
       ],
       "trades": [],
       "rank": 168,
-      "rank_change": -1,
-      "trend": "down",
+      "rank_change": 0,
+      "trend": "same",
       "pts_last3": 44,
       "history": [
         246,
@@ -67753,7 +67753,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8476875,
@@ -67878,7 +67878,7 @@
       "rank": 174,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 25,
+      "pts_last3": 24,
       "history": [
         246,
         342,
@@ -68754,7 +68754,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 1
+          "pts_last": 0
         },
         {
           "id": 8474600,
@@ -68832,7 +68832,7 @@
           "wins": 0,
           "shutouts": 0,
           "otLosses": 0,
-          "pts_last": 2
+          "pts_last": 0
         },
         {
           "id": 8477946,
@@ -69048,7 +69048,7 @@
       "rank": 177,
       "rank_change": 0,
       "trend": "same",
-      "pts_last3": 60,
+      "pts_last3": 57,
       "history": [
         221,
         308,
@@ -70152,7 +70152,7 @@
       "wins": 0,
       "shutouts": 0,
       "otLosses": 0,
-      "pts_last": 2
+      "pts_last": 0
     },
     {
       "id": 8478397,
@@ -70269,7 +70269,7 @@
       "wins": 0,
       "shutouts": 0,
       "otLosses": 0,
-      "pts_last": 3
+      "pts_last": 0
     },
     {
       "id": 8471214,
@@ -70568,7 +70568,7 @@
       "wins": 0,
       "shutouts": 0,
       "otLosses": 0,
-      "pts_last": 2
+      "pts_last": 0
     },
     {
       "id": 8478550,
@@ -70581,7 +70581,7 @@
       "wins": 0,
       "shutouts": 0,
       "otLosses": 0,
-      "pts_last": 1
+      "pts_last": 0
     },
     {
       "id": 8484166,
@@ -70854,7 +70854,7 @@
       "wins": 0,
       "shutouts": 0,
       "otLosses": 0,
-      "pts_last": 1
+      "pts_last": 0
     },
     {
       "id": 8479406,
