@@ -1,887 +1,887 @@
 {
   "Etienne Paquin-Foisy": [
-    35,
     10,
-    29
+    29,
+    8
   ],
   "Benjamin Arcand": [
-    19,
     8,
-    26
+    26,
+    10
   ],
   "Xavier Leblanc": [
-    27,
     11,
-    38
+    38,
+    8
   ],
   "Mathieu Mei": [
-    20,
     3,
-    26
+    26,
+    3
   ],
   "Michel Bolduc": [
-    31,
     17,
-    27
+    27,
+    20
   ],
   "Emmanuelle Lajoie": [
-    23,
     21,
-    24
+    24,
+    15
   ],
   "Steven Parent": [
-    24,
     21,
-    27
+    27,
+    13
   ],
   "Mohamad Bouaram": [
-    36,
     12,
-    46
+    46,
+    14
   ],
   "Patrick Barbieri": [
-    29,
     14,
-    37
+    37,
+    13
   ],
   "Catherine Gaudio": [
-    22,
     14,
-    37
+    37,
+    6
   ],
   "Philippe Martin": [
-    22,
     7,
-    37
+    37,
+    6
   ],
   "Ariel Beauregard Breton": [
-    33,
     6,
-    36
+    36,
+    14
   ],
   "Joel Labadie": [
-    25,
     6,
-    48
+    48,
+    9
   ],
   "Mathieu Huot": [
-    24,
     12,
-    20
+    20,
+    15
   ],
   "Richard Verbanac": [
-    21,
     8,
-    31
+    31,
+    16
   ],
   "Serge Masse": [
-    13,
     7,
-    28
+    28,
+    5
   ],
   "Kevin Gadbois": [
-    20,
     13,
-    37
-  ],
-  "Patrick Bisson": [
-    23,
-    18,
-    27
-  ],
-  "Vincent Cassabon": [
-    23,
-    12,
-    22
-  ],
-  "Alexandre Bergeron": [
-    21,
-    13,
-    23
-  ],
-  "Louis-Philippe Corriveau": [
-    25,
-    6,
-    39
-  ],
-  "Allen Chan": [
-    41,
-    9,
-    22
-  ],
-  "Arnaud Fournier": [
-    23,
-    8,
-    28
-  ],
-  "Serge Arguin": [
-    28,
-    7,
-    35
-  ],
-  "Jean-Benoit Boucher": [
-    23,
-    18,
-    27
-  ],
-  "Olivier Jubelin": [
-    19,
-    8,
-    21
-  ],
-  "Amelie Mercier Arsenault": [
-    23,
-    3,
-    28
-  ],
-  "Noémie Pinsonnault-Duchemin": [
-    28,
-    11,
-    35
-  ],
-  "Carine Adam": [
-    34,
-    4,
-    29
-  ],
-  "Jean-Sebastien Langlois": [
-    23,
-    7,
-    27
-  ],
-  "Naomie Curis-Friedman": [
-    23,
-    7,
-    18
-  ],
-  "Samia Merazga": [
     37,
-    4,
-    40
-  ],
-  "Justine Fournier": [
-    28,
-    6,
-    32
-  ],
-  "Soulaiman Benaamer": [
-    26,
-    10,
-    38
-  ],
-  "Bruno Cournoyer": [
-    17,
-    11,
-    37
-  ],
-  "François Lacerte": [
-    23,
-    14,
-    27
-  ],
-  "Alexy Fafard": [
-    27,
-    14,
-    26
-  ],
-  "Jeanne Lemonde-Trudeau": [
-    26,
-    7,
-    21
-  ],
-  "Josianne Lafontaine": [
-    43,
-    0,
-    23
-  ],
-  "Benoit Gaudet": [
-    24,
-    10,
-    27
-  ],
-  "Eva Marre": [
-    27,
-    15,
-    22
-  ],
-  "Olivier Lemoine": [
-    24,
-    10,
-    32
-  ],
-  "Normand Yelle": [
-    15,
-    21,
-    26
-  ],
-  "Jean Lamoureux": [
-    41,
-    0,
-    29
-  ],
-  "Tristan Juette": [
-    16,
-    14,
-    24
-  ],
-  "Mathieu Labranche": [
-    15,
-    21,
-    34
-  ],
-  "Michael Lee": [
-    38,
-    3,
-    31
-  ],
-  "Rebecca Owen": [
-    33,
-    4,
-    29
-  ],
-  "Robert Dellazizzo": [
-    32,
-    3,
-    31
-  ],
-  "Ludovic Morissette": [
-    22,
-    16,
-    33
-  ],
-  "Pamela Pachal": [
-    22,
-    15,
-    26
-  ],
-  "Hubert Perreault": [
-    26,
-    18,
-    30
-  ],
-  "Julie Harvey": [
-    25,
-    10,
-    34
-  ],
-  "Philippe Khalil": [
-    23,
-    10,
-    27
-  ],
-  "Matthew Totarella": [
-    27,
-    3,
-    43
-  ],
-  "Anthony Lamer": [
-    31,
-    16,
-    31
-  ],
-  "Daniel Reichelson": [
-    27,
-    15,
-    23
-  ],
-  "Jean Francois Boulet": [
-    22,
-    4,
-    32
-  ],
-  "Alexis Lemire": [
-    35,
-    0,
-    26
-  ],
-  "Bakar Amara": [
-    41,
-    3,
-    22
-  ],
-  "Olivier Tom": [
-    19,
-    12,
-    20
-  ],
-  "Xavier Rousseau-Laliberte": [
-    20,
-    11,
-    19
-  ],
-  "Dina Lagonskaya": [
-    29,
-    0,
-    20
-  ],
-  "Mélanie Ouellette": [
-    25,
-    13,
-    26
-  ],
-  "Charles-Olivier Boudrias": [
-    21,
-    3,
-    27
-  ],
-  "Alexandru Rogai": [
-    35,
-    5,
-    30
-  ],
-  "Francis Emond": [
-    27,
-    14,
-    43
-  ],
-  "George Forlini": [
-    19,
-    7,
-    26
-  ],
-  "Nousk Ghailane": [
-    42,
-    0,
-    24
-  ],
-  "Pierre-Luc Pigeon": [
-    37,
-    5,
-    33
-  ],
-  "Ashley Nguyen": [
-    29,
-    9,
-    23
-  ],
-  "Axelle Monnot": [
-    17,
-    19,
-    19
-  ],
-  "Danny Bouchard": [
-    17,
-    19,
-    21
-  ],
-  "Eduardo": [
-    39,
-    0,
-    25
-  ],
-  "Cristina Murillo": [
-    12,
-    22,
-    19
-  ],
-  "Daniel Marcoux": [
-    26,
-    6,
-    34
-  ],
-  "Xavier Lafortune": [
-    22,
-    5,
-    30
-  ],
-  "Frederic Langevin": [
-    24,
-    12,
-    21
-  ],
-  "Gerald Tugas": [
-    31,
-    7,
-    19
-  ],
-  "Samuel Leblanc": [
-    26,
-    7,
-    23
-  ],
-  "Marie-Laurence Boutin": [
-    21,
-    13,
-    40
-  ],
-  "Colin Barbeau": [
-    38,
-    0,
-    26
-  ],
-  "Nathalie Bourgeois": [
-    39,
-    19,
-    31
-  ],
-  "Kalvin Southern": [
-    38,
-    0,
-    24
-  ],
-  "Simon-Pierre Lefebvre": [
-    20,
-    9,
-    24
-  ],
-  "Elisabeth Danis": [
-    32,
-    14,
-    28
-  ],
-  "Isabelle Lemay": [
-    35,
-    0,
-    27
-  ],
-  "Michael Bino": [
-    38,
-    5,
-    24
-  ],
-  "Florence Gagnon": [
-    35,
-    6,
-    27
-  ],
-  "Gabriel De Muy Larose": [
-    27,
-    14,
-    19
-  ],
-  "Marc-Antoine Dery": [
-    33,
-    20,
-    25
-  ],
-  "Vincent Joyal": [
-    16,
-    7,
-    28
-  ],
-  "Robert Austen": [
-    14,
-    15,
-    23
-  ],
-  "Regina Nair": [
-    30,
-    13,
-    18
-  ],
-  "Charles-Antoine Dubeau": [
-    26,
-    17,
-    27
-  ],
-  "Nick Totarella": [
-    26,
-    7,
-    27
-  ],
-  "Marc-Antoine Lebel": [
-    41,
-    3,
-    36
-  ],
-  "Hakjun Oh": [
-    44,
-    8,
-    30
-  ],
-  "Thomas Gueville": [
-    29,
-    7,
-    32
-  ],
-  "Alondra Rima": [
-    23,
-    6,
-    34
-  ],
-  "Marlyn Tchoukuegno": [
-    9,
-    22,
-    35
-  ],
-  "Florence Riopel": [
-    37,
-    0,
-    26
-  ],
-  "Dany Lafontaine": [
-    17,
-    16,
-    19
-  ],
-  "Marie-Claude Tremblay": [
-    17,
-    9,
-    29
-  ],
-  "Vinh Truong": [
-    37,
-    0,
-    27
-  ],
-  "Gabrielle Lamirande-Gauvin": [
-    27,
-    9,
-    25
-  ],
-  "Jacob Bissonnette": [
-    35,
-    0,
-    27
-  ],
-  "Alexia Fiorilli": [
-    29,
-    4,
-    23
-  ],
-  "Mounir Tamimi": [
-    25,
-    3,
-    30
-  ],
-  "Andreanne Blais": [
-    17,
-    10,
-    27
-  ],
-  "Martin Bélanger": [
-    20,
-    7,
-    25
-  ],
-  "Pier-Olivier Hotte-Rene": [
-    18,
-    27,
     17
   ],
-  "Mathieu St-Pierre": [
-    21,
-    12,
-    38
-  ],
-  "Leandro Pereira": [
-    25,
-    14,
-    35
-  ],
-  "Nicolas Besner": [
-    36,
-    7,
-    29
-  ],
-  "Jean-Sebastien Bisaillon": [
-    34,
-    7,
-    27
-  ],
-  "Martin Brunet": [
-    20,
-    5,
-    40
-  ],
-  "Martin Beaulieu": [
-    30,
-    5,
-    26
-  ],
-  "John Greene": [
-    20,
-    6,
-    29
-  ],
-  "Xavier Monette": [
-    32,
-    4,
-    33
-  ],
-  "Louis-Philippe Dufresne Viau": [
-    28,
-    5,
-    40
-  ],
-  "Jean Gohin": [
-    37,
-    0,
-    25
-  ],
-  "Shayne Renaud": [
-    29,
-    9,
-    22
-  ],
-  "Aymeric Bellefeuille": [
-    12,
-    14,
-    27
-  ],
-  "Logan Bélanger": [
-    32,
-    5,
-    30
-  ],
-  "Marc-Antoine Laforest": [
-    17,
-    9,
-    28
-  ],
-  "Jean-Marc Gauthier": [
-    25,
-    7,
-    24
-  ],
-  "Yanick Tremblay": [
-    28,
-    6,
-    40
-  ],
-  "Sabrina Ficara": [
+  "Patrick Bisson": [
+    18,
     27,
-    16,
-    31
+    18
   ],
-  "Lenna Gatouillat": [
-    17,
-    3,
-    35
+  "Vincent Cassabon": [
+    12,
+    22,
+    13
   ],
-  "Fabrice Danger": [
-    31,
+  "Alexandre Bergeron": [
+    13,
+    23,
+    10
+  ],
+  "Louis-Philippe Corriveau": [
+    6,
+    39,
+    9
+  ],
+  "Allen Chan": [
+    9,
+    22,
+    11
+  ],
+  "Arnaud Fournier": [
+    8,
+    28,
+    10
+  ],
+  "Serge Arguin": [
     7,
+    35,
+    18
+  ],
+  "Jean-Benoit Boucher": [
+    18,
+    27,
+    10
+  ],
+  "Olivier Jubelin": [
+    8,
+    21,
+    17
+  ],
+  "Amelie Mercier Arsenault": [
+    3,
+    28,
+    8
+  ],
+  "Noémie Pinsonnault-Duchemin": [
+    11,
+    35,
+    8
+  ],
+  "Carine Adam": [
+    4,
+    29,
+    17
+  ],
+  "Jean-Sebastien Langlois": [
+    7,
+    27,
+    12
+  ],
+  "Naomie Curis-Friedman": [
+    7,
+    18,
+    9
+  ],
+  "Samia Merazga": [
+    4,
+    40,
+    19
+  ],
+  "Justine Fournier": [
+    6,
+    32,
+    20
+  ],
+  "Soulaiman Benaamer": [
+    10,
+    38,
+    14
+  ],
+  "Bruno Cournoyer": [
+    11,
+    37,
+    10
+  ],
+  "François Lacerte": [
+    14,
+    27,
+    5
+  ],
+  "Alexy Fafard": [
+    14,
+    26,
+    12
+  ],
+  "Jeanne Lemonde-Trudeau": [
+    7,
+    21,
+    7
+  ],
+  "Josianne Lafontaine": [
+    0,
+    23,
+    13
+  ],
+  "Benoit Gaudet": [
+    10,
+    27,
+    8
+  ],
+  "Eva Marre": [
+    15,
+    22,
+    14
+  ],
+  "Olivier Lemoine": [
+    10,
+    32,
+    17
+  ],
+  "Normand Yelle": [
+    21,
+    26,
+    10
+  ],
+  "Jean Lamoureux": [
+    0,
+    29,
+    12
+  ],
+  "Tristan Juette": [
+    14,
+    24,
+    10
+  ],
+  "Mathieu Labranche": [
+    21,
+    34,
+    4
+  ],
+  "Michael Lee": [
+    3,
+    31,
+    9
+  ],
+  "Rebecca Owen": [
+    4,
+    29,
+    13
+  ],
+  "Robert Dellazizzo": [
+    3,
+    31,
+    19
+  ],
+  "Ludovic Morissette": [
+    16,
+    33,
+    16
+  ],
+  "Pamela Pachal": [
+    15,
+    26,
+    12
+  ],
+  "Hubert Perreault": [
+    18,
+    30,
+    10
+  ],
+  "Julie Harvey": [
+    10,
+    34,
+    14
+  ],
+  "Philippe Khalil": [
+    10,
+    27,
+    8
+  ],
+  "Matthew Totarella": [
+    3,
+    43,
+    0
+  ],
+  "Anthony Lamer": [
+    16,
+    31,
+    13
+  ],
+  "Daniel Reichelson": [
+    15,
+    23,
+    11
+  ],
+  "Jean Francois Boulet": [
+    4,
+    32,
+    3
+  ],
+  "Alexis Lemire": [
+    0,
+    26,
+    13
+  ],
+  "Bakar Amara": [
+    3,
+    22,
     21
   ],
-  "Ahmad Bou Aram": [
+  "Olivier Tom": [
+    12,
+    20,
+    11
+  ],
+  "Xavier Rousseau-Laliberte": [
+    11,
     19,
+    8
+  ],
+  "Dina Lagonskaya": [
+    0,
+    20,
+    11
+  ],
+  "Mélanie Ouellette": [
+    13,
+    26,
+    18
+  ],
+  "Charles-Olivier Boudrias": [
+    3,
+    27,
+    7
+  ],
+  "Alexandru Rogai": [
+    5,
+    30,
+    16
+  ],
+  "Francis Emond": [
+    14,
+    43,
+    6
+  ],
+  "George Forlini": [
+    7,
+    26,
+    4
+  ],
+  "Nousk Ghailane": [
+    0,
+    24,
+    13
+  ],
+  "Pierre-Luc Pigeon": [
+    5,
+    33,
+    9
+  ],
+  "Ashley Nguyen": [
+    9,
+    23,
+    7
+  ],
+  "Axelle Monnot": [
+    19,
+    19,
+    10
+  ],
+  "Danny Bouchard": [
+    19,
+    21,
+    15
+  ],
+  "Eduardo": [
+    0,
+    25,
+    11
+  ],
+  "Cristina Murillo": [
+    22,
+    19,
+    10
+  ],
+  "Daniel Marcoux": [
+    6,
+    34,
+    10
+  ],
+  "Xavier Lafortune": [
+    5,
+    30,
+    15
+  ],
+  "Frederic Langevin": [
+    12,
+    21,
+    7
+  ],
+  "Gerald Tugas": [
+    7,
+    19,
+    9
+  ],
+  "Samuel Leblanc": [
+    7,
+    23,
+    9
+  ],
+  "Marie-Laurence Boutin": [
+    13,
+    40,
+    13
+  ],
+  "Colin Barbeau": [
+    0,
+    26,
+    11
+  ],
+  "Nathalie Bourgeois": [
+    19,
+    31,
+    16
+  ],
+  "Kalvin Southern": [
+    0,
+    24,
+    11
+  ],
+  "Simon-Pierre Lefebvre": [
+    9,
+    24,
+    7
+  ],
+  "Elisabeth Danis": [
+    14,
+    28,
+    8
+  ],
+  "Isabelle Lemay": [
+    0,
+    27,
+    11
+  ],
+  "Michael Bino": [
+    5,
+    24,
+    6
+  ],
+  "Florence Gagnon": [
+    6,
+    27,
+    2
+  ],
+  "Gabriel De Muy Larose": [
+    14,
+    19,
+    9
+  ],
+  "Marc-Antoine Dery": [
+    20,
+    25,
+    14
+  ],
+  "Vincent Joyal": [
+    7,
+    28,
+    3
+  ],
+  "Robert Austen": [
+    15,
+    23,
+    12
+  ],
+  "Regina Nair": [
+    13,
+    18,
+    10
+  ],
+  "Charles-Antoine Dubeau": [
+    17,
+    27,
+    9
+  ],
+  "Nick Totarella": [
+    7,
+    27,
+    18
+  ],
+  "Marc-Antoine Lebel": [
+    3,
+    36,
+    12
+  ],
+  "Hakjun Oh": [
+    8,
+    30,
+    10
+  ],
+  "Thomas Gueville": [
+    7,
+    32,
+    19
+  ],
+  "Alondra Rima": [
+    6,
+    34,
+    16
+  ],
+  "Marlyn Tchoukuegno": [
+    22,
+    35,
+    16
+  ],
+  "Florence Riopel": [
+    0,
+    26,
+    7
+  ],
+  "Dany Lafontaine": [
+    16,
+    19,
+    6
+  ],
+  "Marie-Claude Tremblay": [
+    9,
+    29,
+    15
+  ],
+  "Vinh Truong": [
+    0,
+    27,
+    9
+  ],
+  "Gabrielle Lamirande-Gauvin": [
+    9,
+    25,
+    11
+  ],
+  "Jacob Bissonnette": [
+    0,
+    27,
+    11
+  ],
+  "Alexia Fiorilli": [
     4,
-    26
+    23,
+    15
+  ],
+  "Mounir Tamimi": [
+    3,
+    30,
+    18
+  ],
+  "Andreanne Blais": [
+    10,
+    27,
+    23
+  ],
+  "Martin Bélanger": [
+    7,
+    25,
+    8
+  ],
+  "Pier-Olivier Hotte-Rene": [
+    27,
+    17,
+    12
+  ],
+  "Mathieu St-Pierre": [
+    12,
+    38,
+    5
+  ],
+  "Leandro Pereira": [
+    14,
+    35,
+    14
+  ],
+  "Nicolas Besner": [
+    7,
+    29,
+    11
+  ],
+  "Jean-Sebastien Bisaillon": [
+    7,
+    27,
+    11
+  ],
+  "Martin Brunet": [
+    5,
+    40,
+    9
+  ],
+  "Martin Beaulieu": [
+    5,
+    26,
+    7
+  ],
+  "John Greene": [
+    6,
+    29,
+    11
+  ],
+  "Xavier Monette": [
+    4,
+    33,
+    7
+  ],
+  "Louis-Philippe Dufresne Viau": [
+    5,
+    40,
+    8
+  ],
+  "Jean Gohin": [
+    0,
+    25,
+    13
+  ],
+  "Shayne Renaud": [
+    9,
+    22,
+    14
+  ],
+  "Aymeric Bellefeuille": [
+    14,
+    27,
+    12
+  ],
+  "Logan Bélanger": [
+    5,
+    30,
+    10
+  ],
+  "Marc-Antoine Laforest": [
+    9,
+    28,
+    9
+  ],
+  "Jean-Marc Gauthier": [
+    7,
+    24,
+    14
+  ],
+  "Yanick Tremblay": [
+    6,
+    40,
+    10
+  ],
+  "Sabrina Ficara": [
+    16,
+    31,
+    11
+  ],
+  "Lenna Gatouillat": [
+    3,
+    35,
+    21
+  ],
+  "Fabrice Danger": [
+    7,
+    21,
+    11
+  ],
+  "Ahmad Bou Aram": [
+    4,
+    26,
+    12
   ],
   "Philippe Denis-Ducharme": [
-    39,
     3,
-    23
+    23,
+    15
   ],
   "Jessica Forest": [
-    27,
     11,
-    26
+    26,
+    11
   ],
   "Andrew Middleton": [
-    24,
     10,
-    23
+    23,
+    5
   ],
   "Samantha Levac": [
     16,
-    16,
-    22
-  ],
-  "Alain Roy": [
-    13,
-    3,
-    29
-  ],
-  "Léonore Jean-François": [
-    35,
-    15,
-    38
-  ],
-  "Laurence Gamache": [
-    30,
-    11,
-    43
-  ],
-  "Quentin Tuphile": [
-    34,
-    7,
-    26
-  ],
-  "Lucas Parkinson": [
-    28,
-    7,
-    45
-  ],
-  "Caroline Bergeron": [
-    20,
-    14,
-    36
-  ],
-  "Cédrick Charest": [
-    14,
-    12,
-    34
-  ],
-  "Karl St-André": [
-    20,
-    8,
-    37
-  ],
-  "Nicolas St-Pierre": [
-    21,
-    10,
-    26
-  ],
-  "Dominic Neveu": [
-    20,
-    11,
-    20
-  ],
-  "Anne-Laurence Trudeau": [
-    24,
-    0,
-    28
-  ],
-  "Marine Quemeneur": [
-    24,
-    14,
-    28
-  ],
-  "Jules Saint-Jean": [
-    33,
-    11,
+    22,
     18
   ],
-  "Alexandre Neal": [
-    15,
-    8,
-    45
+  "Alain Roy": [
+    3,
+    29,
+    10
   ],
-  "Veronique Therrien": [
-    9,
+  "Léonore Jean-François": [
     15,
+    38,
     19
   ],
-  "Chloe Sallé": [
-    30,
-    3,
-    28
-  ],
-  "Sophie Couture": [
+  "Laurence Gamache": [
     11,
-    0,
-    41
+    43,
+    11
   ],
-  "Charles Simard": [
-    23,
-    4,
-    36
-  ],
-  "Maxime Beaudry-Lemay": [
-    18,
-    11,
-    21
-  ],
-  "Michael Brie": [
-    23,
-    15,
-    33
-  ],
-  "Guildo Gagnon": [
-    31,
+  "Quentin Tuphile": [
     7,
-    25
-  ],
-  "Yves Couture": [
-    24,
-    15,
-    14
-  ],
-  "Samuel Rouleau": [
-    8,
-    7,
-    30
-  ],
-  "Antoine Duguay": [
-    27,
-    6,
-    27
-  ],
-  "Guillaume Leblanc": [
-    12,
-    6,
+    26,
     23
   ],
-  "Charles Gauthier": [
-    29,
+  "Lucas Parkinson": [
+    7,
+    45,
+    5
+  ],
+  "Caroline Bergeron": [
+    14,
+    36,
+    8
+  ],
+  "Cédrick Charest": [
+    12,
+    34,
+    11
+  ],
+  "Karl St-André": [
+    8,
+    37,
+    6
+  ],
+  "Nicolas St-Pierre": [
+    10,
+    26,
+    1
+  ],
+  "Dominic Neveu": [
+    11,
+    20,
+    11
+  ],
+  "Anne-Laurence Trudeau": [
+    0,
+    28,
+    11
+  ],
+  "Marine Quemeneur": [
+    14,
+    28,
+    10
+  ],
+  "Jules Saint-Jean": [
+    11,
+    18,
+    8
+  ],
+  "Alexandre Neal": [
+    8,
+    45,
+    11
+  ],
+  "Veronique Therrien": [
+    15,
+    19,
+    8
+  ],
+  "Chloe Sallé": [
+    3,
+    28,
+    15
+  ],
+  "Sophie Couture": [
+    0,
+    41,
+    2
+  ],
+  "Charles Simard": [
+    4,
+    36,
+    5
+  ],
+  "Maxime Beaudry-Lemay": [
+    11,
+    21,
+    9
+  ],
+  "Michael Brie": [
+    15,
+    33,
+    12
+  ],
+  "Guildo Gagnon": [
+    7,
+    25,
+    11
+  ],
+  "Yves Couture": [
+    15,
+    14,
+    9
+  ],
+  "Samuel Rouleau": [
+    7,
+    30,
+    3
+  ],
+  "Antoine Duguay": [
     6,
-    31
+    27,
+    11
+  ],
+  "Guillaume Leblanc": [
+    6,
+    23,
+    5
+  ],
+  "Charles Gauthier": [
+    6,
+    31,
+    9
   ],
   "Line Poirier": [
-    13,
     9,
-    36
+    36,
+    9
   ],
   "Steeve Simard": [
-    25,
     14,
-    20
+    20,
+    21
   ],
   "Julie Arseneault": [
-    33,
     11,
-    27
+    27,
+    11
   ],
   "Jordan Moman": [
-    10,
     9,
-    25
+    25,
+    5
   ],
   "Marc Cousineau": [
-    24,
     5,
-    26
+    26,
+    13
   ],
   "Vincent Coulombe": [
-    12,
     15,
-    26
+    26,
+    7
   ],
   "Rami El Mays": [
-    30,
     20,
-    27
+    27,
+    17
   ],
   "Lyès Hacini": [
-    9,
     11,
-    27
+    27,
+    6
   ],
   "Serge Danis": [
-    23,
     20,
-    29
+    29,
+    10
   ],
   "Janet Long": [
-    17,
     10,
-    38
+    38,
+    17
   ],
   "Aya el Khazen": [
-    19,
     10,
-    22
+    22,
+    13
   ],
   "Jean-Philip Tremblay": [
-    32,
     12,
-    25
+    25,
+    6
   ],
   "Lauriane Marchand": [
-    37,
     7,
-    19
+    19,
+    10
   ],
   "Francois Létourneau": [
-    14,
     11,
-    26
+    26,
+    9
   ],
   "Olivier Guimond": [
-    30,
     8,
-    31
+    31,
+    19
   ]
 }
