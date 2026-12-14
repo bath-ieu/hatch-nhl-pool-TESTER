@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:13:37.928218+00:00",
+ "generated_at": "2026-12-14T18:26:52.441382+00:00",
  "yesterday": {
   "date": "2026-12-13",
   "label": "Dimanche 13 décembre 2026",
@@ -12,7 +12,7 @@
      "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
      "record": "18-13-1",
      "score": 1,
-     "sog": 17,
+     "sog": 16,
      "color": "#FFB81C"
     },
     "home": {
@@ -153,10 +153,10 @@
       "name": "P. Kochetkov",
       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8481611.png",
       "decision": "V",
-      "shotsAgainst": 17,
+      "shotsAgainst": 16,
       "goalsAgainst": 1,
-      "saves": 16,
-      "savePctg": ".941",
+      "saves": 15,
+      "savePctg": ".938",
       "pool": false
      }
     ]
@@ -305,7 +305,7 @@
      "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
      "record": "12-17-5",
      "score": 3,
-     "sog": 23,
+     "sog": 25,
      "color": "#00205B"
     },
     "goals": [
@@ -477,10 +477,10 @@
       "name": "V. Husso",
       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8478024.png",
       "decision": "V",
-      "shotsAgainst": 23,
+      "shotsAgainst": 25,
       "goalsAgainst": 3,
-      "saves": 20,
-      "savePctg": ".870",
+      "saves": 22,
+      "savePctg": ".880",
       "pool": false
      },
      {
