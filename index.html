@@ -888,6 +888,13 @@ th { color: #75828f; font-weight: 700; text-transform: uppercase; font-size: 0.7
   align-self: flex-end;
 }
 
+.badge-traj-line {
+  font-size: 0.78rem;
+  color: #425563;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
 .badge-holders-container {
   display: flex;
   flex-direction: column;
@@ -1560,7 +1567,7 @@ th { color: #75828f; }
   <!-- VUE 8 : LNH — HIER SOIR & CE SOIR -->
   <div id="lnhView" style="display:none">
     <div class="lnh-top" id="lnhTop">
-      <span class="lnh-top-date" id="lnhDate">Mercredi 25 novembre 2026 · 14 matchs</span>
+      <span class="lnh-top-date" id="lnhDate">Chargement…</span>
       <div class="lnh-tabs" id="lnhTabs">
         <button type="button" class="view-btn active" id="btnLnhHier" onclick="showLnhSection('hier')">Hier</button>
         <button type="button" class="view-btn" id="btnLnhCeSoir" onclick="showLnhSection('ce-soir')">Aujourd'hui</button>
@@ -1963,12 +1970,7 @@ function computeBadges() {
     }
   });
 
-  if (maxGain <= 0 && allParticipants.length > 0) {
-    maxGain = 1;
-    gainWinners = [allParticipants[0].name];
-  }
-
-  if (hadPointsYesterday && gainWinners.length > 0) {
+  if (hadPointsYesterday && maxGain > 0 && gainWinners.length > 0) {
     badgeLastHolders['📈 Plus forte hausse'] = gainWinners[gainWinners.length - 1];
     gainWinners.forEach(wName => {
       if (!specialBadges[wName]) specialBadges[wName] = {};
@@ -2338,12 +2340,26 @@ function renderBadgesTab() {
     if (holders.length > 0) {
       holderHtml = `
         <div class="badge-holders-container">
-          ${holders.map(h => `
+          ${holders.map(h => {
+            let traj = '';
+            if (b.key === '📈 Plus forte hausse') {
+              const idx = allParticipants.findIndex(x => x.name === h.name);
+              const p = idx >= 0 ? allParticipants[idx] : null;
+              if (p && p.rank_change > 0) {
+                const cur = idx + 1;
+                const prev = cur + p.rank_change;
+                const ord = n => (n === 1 ? '1er' : n + 'e');
+                traj = `<span class="badge-traj-line">${ord(prev)} → ${ord(cur)}</span>`;
+              }
+            }
+            return `
             <div class="badge-holder-block">
               <span class="orange-team-name" style="font-size:0.9rem;">${TEAM_NAMES[h.name] || h.name}</span>
               <span class="gray-user-name" style="font-size:0.75rem;">${h.name}</span>
+              ${traj}
             </div>
-          `).join('')}
+          `;
+          }).join('')}
         </div>
       `;
     }
@@ -2899,6 +2915,8 @@ async function loadLnhGames() {
     renderLnh();
   } catch (e) {
     console.error(e);
+    const dEl = document.getElementById('lnhDate');
+    if (dEl) dEl.textContent = '';
     if (hierEl) hierEl.innerHTML = '<p class="lnh-empty">Impossible de charger les matchs (games.json manquant).</p>';
     if (ceSoirEl) ceSoirEl.innerHTML = '';
   }
