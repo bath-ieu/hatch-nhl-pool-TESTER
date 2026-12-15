@@ -1,92 +1,98 @@
 {
- "generated_at": "2026-12-14T18:26:52.441382+00:00",
+ "generated_at": "2026-12-15T08:13:42.719763+00:00",
  "yesterday": {
-  "date": "2026-12-13",
-  "label": "Dimanche 13 décembre 2026",
+  "date": "2026-12-14",
+  "label": "Lundi 14 décembre 2026",
   "games": [
    {
-    "id": 2026020527,
+    "id": 2026020531,
     "away": {
-     "abbrev": "BOS",
-     "name": "Bruins",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-     "record": "18-13-1",
-     "score": 1,
-     "sog": 16,
-     "color": "#FFB81C"
+     "abbrev": "BUF",
+     "name": "Sabres",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+     "record": "15-13-5",
+     "score": 4,
+     "sog": 19,
+     "color": "#003087"
     },
     "home": {
-     "abbrev": "CAR",
-     "name": "Hurricanes",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-     "record": "25-4-3",
-     "score": 4,
-     "sog": 36,
-     "color": "#CE1126"
+     "abbrev": "OTT",
+     "name": "Senators",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+     "record": "22-9-5",
+     "score": 3,
+     "sog": 21,
+     "color": "#C52032"
     },
     "goals": [
      {
       "period": "1re période",
-      "time": "01:45",
+      "time": "06:31",
       "scorer": {
-       "id": 8473533,
-       "name": "J. Staal",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8473533.png",
-       "team": "CAR",
-       "goalsToDate": 2,
+       "id": 8473512,
+       "name": "C. Giroux",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8473512.png",
+       "team": "OTT",
+       "goalsToDate": 7,
        "pool": false
       },
-      "assists": [],
+      "assists": [
+       {
+        "id": 8478469,
+        "name": "T. Chabot",
+        "pool": false
+       },
+       {
+        "id": 8482092,
+        "name": "R. Greig",
+        "pool": false
+       }
+      ],
       "awayScore": 0,
       "homeScore": 1
      },
      {
       "period": "1re période",
-      "time": "15:49",
+      "time": "06:46",
       "scorer": {
-       "id": 8482177,
-       "name": "M. Khusnutdinov",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482177.png",
-       "team": "BOS",
-       "goalsToDate": 5,
-       "pool": false
+       "id": 8482116,
+       "name": "T. Stützle",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8482116.png",
+       "team": "OTT",
+       "goalsToDate": 18,
+       "pool": true
       },
       "assists": [
        {
-        "id": 8479999,
-        "name": "C. Mittelstadt",
-        "pool": false
-       },
-       {
-        "id": 8481219,
-        "name": "J. Aspirot",
+        "id": 8482095,
+        "name": "T. Kleven",
         "pool": false
        }
       ],
-      "awayScore": 1,
-      "homeScore": 1
+      "awayScore": 0,
+      "homeScore": 2
      },
      {
       "period": "2e période",
-      "time": "06:03",
+      "time": "03:22",
       "scorer": {
-       "id": 8477478,
-       "name": "W. Carrier",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8477478.png",
-       "team": "CAR",
-       "goalsToDate": 3,
-       "pool": false
+       "id": 8480839,
+       "name": "R. Dahlin",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8480839.png",
+       "team": "BUF",
+       "goalsToDate": 8,
+       "pool": true
       },
       "assists": [
        {
-        "id": 8478427,
-        "name": "S. Aho",
-        "pool": true
+        "id": 8483468,
+        "name": "J.Kulich",
+        "pool": false
        },
        {
-        "id": 8480830,
-        "name": "A. Svechnikov",
-        "pool": true
+        "id": 8475722,
+        "name": "J. Zucker",
+        "pool": false
        }
       ],
       "awayScore": 1,
@@ -94,25 +100,218 @@
      },
      {
       "period": "2e période",
-      "time": "18:17",
+      "time": "15:46",
       "scorer": {
-       "id": 8482809,
-       "name": "J. Blake",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8482809.png",
-       "team": "CAR",
-       "goalsToDate": 12,
+       "id": 8482116,
+       "name": "T. Stützle",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8482116.png",
+       "team": "OTT",
+       "goalsToDate": 19,
+       "pool": true
+      },
+      "assists": [],
+      "awayScore": 1,
+      "homeScore": 3
+     },
+     {
+      "period": "2e période",
+      "time": "18:34",
+      "scorer": {
+       "id": 8484145,
+       "name": "Z. Benson",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484145.png",
+       "team": "BUF",
+       "goalsToDate": 9,
+       "pool": true
+      },
+      "assists": [],
+      "awayScore": 2,
+      "homeScore": 3
+     },
+     {
+      "period": "3e période",
+      "time": "13:02",
+      "scorer": {
+       "id": 8482097,
+       "name": "J. Quinn",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8482097.png",
+       "team": "BUF",
+       "goalsToDate": 17,
+       "pool": false
+      },
+      "assists": [
+       {
+        "id": 8484145,
+        "name": "Z. Benson",
+        "pool": true
+       },
+       {
+        "id": 8480064,
+        "name": "J. Norris",
+        "pool": true
+       }
+      ],
+      "awayScore": 3,
+      "homeScore": 3
+     },
+     {
+      "period": "Prolongation",
+      "time": "02:02",
+      "scorer": {
+       "id": 8484797,
+       "name": "K. Helenius",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484797.png",
+       "team": "BUF",
+       "goalsToDate": 4,
+       "pool": false
+      },
+      "assists": [
+       {
+        "id": 8484145,
+        "name": "Z. Benson",
+        "pool": true
+       },
+       {
+        "id": 8480839,
+        "name": "R. Dahlin",
+        "pool": true
+       }
+      ],
+      "awayScore": 4,
+      "homeScore": 3
+     }
+    ],
+    "goalies": [
+     {
+      "team": "BUF",
+      "id": 8481551,
+      "name": "C. Ellis",
+      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8481551.png",
+      "decision": "V",
+      "shotsAgainst": 21,
+      "goalsAgainst": 3,
+      "saves": 18,
+      "savePctg": ".857",
+      "pool": false
+     },
+     {
+      "team": "OTT",
+      "id": 8481035,
+      "name": "S. Ersson",
+      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8481035.png",
+      "decision": "",
+      "shotsAgainst": 19,
+      "goalsAgainst": 4,
+      "saves": 15,
+      "savePctg": ".789",
+      "pool": false
+     }
+    ]
+   },
+   {
+    "id": 2026020532,
+    "away": {
+     "abbrev": "FLA",
+     "name": "Panthers",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+     "record": "20-10-4",
+     "score": 3,
+     "sog": 32,
+     "color": "#C8102E"
+    },
+    "home": {
+     "abbrev": "PHI",
+     "name": "Flyers",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+     "record": "12-17-6",
+     "score": 4,
+     "sog": 19,
+     "color": "#F74902"
+    },
+    "goals": [
+     {
+      "period": "1re période",
+      "time": "15:24",
+      "scorer": {
+       "id": 8484387,
+       "name": "M. Michkov",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484387.png",
+       "team": "PHI",
+       "goalsToDate": 15,
        "pool": true
       },
       "assists": [
        {
-        "id": 8475791,
-        "name": "T. Hall",
+        "id": 8481122,
+        "name": "S. Benoit",
         "pool": false
        },
        {
-        "id": 8482702,
-        "name": "L. Stankoven",
+        "id": 8480220,
+        "name": "N. Cates",
+        "pool": false
+       }
+      ],
+      "awayScore": 0,
+      "homeScore": 1
+     },
+     {
+      "period": "2e période",
+      "time": "03:19",
+      "scorer": {
+       "id": 8481533,
+       "name": "T. Zegras",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481533.png",
+       "team": "PHI",
+       "goalsToDate": 6,
+       "pool": true
+      },
+      "assists": [
+       {
+        "id": 8484387,
+        "name": "M. Michkov",
         "pool": true
+       },
+       {
+        "id": 8482142,
+        "name": "J. Drysdale",
+        "pool": false
+       }
+      ],
+      "awayScore": 0,
+      "homeScore": 2
+     },
+     {
+      "period": "2e période",
+      "time": "09:28",
+      "scorer": {
+       "id": 8480015,
+       "name": "O. Tippett",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8480015.png",
+       "team": "PHI",
+       "goalsToDate": 7,
+       "pool": false
+      },
+      "assists": [],
+      "awayScore": 0,
+      "homeScore": 3
+     },
+     {
+      "period": "2e période",
+      "time": "10:21",
+      "scorer": {
+       "id": 8474189,
+       "name": "L. Eller",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8474189.png",
+       "team": "FLA",
+       "goalsToDate": 5,
+       "pool": false
+      },
+      "assists": [
+       {
+        "id": 8484304,
+        "name": "U. Balinskis",
+        "pool": false
        }
       ],
       "awayScore": 1,
@@ -120,89 +319,309 @@
      },
      {
       "period": "3e période",
-      "time": "11:13",
+      "time": "07:51",
       "scorer": {
-       "id": 8482702,
-       "name": "L. Stankoven",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8482702.png",
-       "team": "CAR",
-       "goalsToDate": 12,
+       "id": 8477935,
+       "name": "S. Bennett",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477935.png",
+       "team": "FLA",
+       "goalsToDate": 14,
+       "pool": false
+      },
+      "assists": [
+       {
+        "id": 8484304,
+        "name": "U. Balinskis",
+        "pool": false
+       },
+       {
+        "id": 8480801,
+        "name": "B. Tkachuk",
+        "pool": true
+       }
+      ],
+      "awayScore": 2,
+      "homeScore": 3
+     },
+     {
+      "period": "3e période",
+      "time": "10:04",
+      "scorer": {
+       "id": 8477495,
+       "name": "S. Jones",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8477495.png",
+       "team": "FLA",
+       "goalsToDate": 6,
+       "pool": true
+      },
+      "assists": [
+       {
+        "id": 8477493,
+        "name": "A. Barkov",
+        "pool": true
+       },
+       {
+        "id": 8477409,
+        "name": "C. Verhaeghe",
+        "pool": false
+       }
+      ],
+      "awayScore": 3,
+      "homeScore": 3
+     },
+     {
+      "period": "Tirs de barrage",
+      "time": "00:00",
+      "scorer": {
+       "id": 8476461,
+       "name": "S. Couturier",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8476461.png",
+       "team": "PHI",
+       "goalsToDate": 0,
+       "pool": false
+      },
+      "assists": [],
+      "awayScore": 3,
+      "homeScore": 4
+     }
+    ],
+    "goalies": [
+     {
+      "team": "FLA",
+      "id": 8481033,
+      "name": "A. Schmid",
+      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8481033.png",
+      "decision": "",
+      "shotsAgainst": 19,
+      "goalsAgainst": 3,
+      "saves": 16,
+      "savePctg": ".842",
+      "pool": false
+     },
+     {
+      "team": "PHI",
+      "id": 8479361,
+      "name": "J. Woll",
+      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8479361.png",
+      "decision": "V",
+      "shotsAgainst": 32,
+      "goalsAgainst": 3,
+      "saves": 29,
+      "savePctg": ".906",
+      "pool": false
+     }
+    ]
+   },
+   {
+    "id": 2026020533,
+    "away": {
+     "abbrev": "EDM",
+     "name": "Oilers",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+     "record": "24-8-4",
+     "score": 1,
+     "sog": 20,
+     "color": "#FF4C00"
+    },
+    "home": {
+     "abbrev": "MTL",
+     "name": "Canadiens",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+     "record": "17-12-6",
+     "score": 4,
+     "sog": 20,
+     "color": "#AF1E2D"
+    },
+    "goals": [
+     {
+      "period": "1re période",
+      "time": "10:42",
+      "scorer": {
+       "id": 8480865,
+       "name": "N. Dobson",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8480865.png",
+       "team": "MTL",
+       "goalsToDate": 2,
        "pool": true
       },
       "assists": [],
+      "awayScore": 0,
+      "homeScore": 1
+     },
+     {
+      "period": "1re période",
+      "time": "12:43",
+      "scorer": {
+       "id": 8478402,
+       "name": "C. McDavid",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8478402.png",
+       "team": "EDM",
+       "goalsToDate": 22,
+       "pool": true
+      },
+      "assists": [
+       {
+        "id": 8477934,
+        "name": "L. Draisaitl",
+        "pool": true
+       },
+       {
+        "id": 8480803,
+        "name": "E. Bouchard",
+        "pool": true
+       }
+      ],
+      "awayScore": 1,
+      "homeScore": 1
+     },
+     {
+      "period": "1re période",
+      "time": "14:26",
+      "scorer": {
+       "id": 8477946,
+       "name": "D. Larkin",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8477946.png",
+       "team": "MTL",
+       "goalsToDate": 6,
+       "pool": true
+      },
+      "assists": [
+       {
+        "id": 8483515,
+        "name": "J. Slafkovský",
+        "pool": true
+       },
+       {
+        "id": 8480018,
+        "name": "N. Suzuki",
+        "pool": true
+       }
+      ],
+      "awayScore": 1,
+      "homeScore": 2
+     },
+     {
+      "period": "1re période",
+      "time": "16:43",
+      "scorer": {
+       "id": 8483515,
+       "name": "J. Slafkovský",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8483515.png",
+       "team": "MTL",
+       "goalsToDate": 7,
+       "pool": true
+      },
+      "assists": [
+       {
+        "id": 8477946,
+        "name": "D. Larkin",
+        "pool": true
+       },
+       {
+        "id": 8481540,
+        "name": "C. Caufield",
+        "pool": true
+       }
+      ],
+      "awayScore": 1,
+      "homeScore": 3
+     },
+     {
+      "period": "2e période",
+      "time": "08:18",
+      "scorer": {
+       "id": 8482775,
+       "name": "O. Kapanen",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482775.png",
+       "team": "MTL",
+       "goalsToDate": 6,
+       "pool": true
+      },
+      "assists": [
+       {
+        "id": 8481618,
+        "name": "A. Newhook",
+        "pool": true
+       },
+       {
+        "id": 8477946,
+        "name": "D. Larkin",
+        "pool": true
+       }
+      ],
       "awayScore": 1,
       "homeScore": 4
      }
     ],
     "goalies": [
      {
-      "team": "BOS",
-      "id": 8480022,
-      "name": "M. DiPietro",
-      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8480022.png",
+      "team": "EDM",
+      "id": 8482221,
+      "name": "D. Levi",
+      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482221.png",
       "decision": "D",
-      "shotsAgainst": 36,
+      "shotsAgainst": 20,
       "goalsAgainst": 4,
-      "saves": 32,
-      "savePctg": ".889",
+      "saves": 16,
+      "savePctg": ".800",
       "pool": false
      },
      {
-      "team": "CAR",
-      "id": 8481611,
-      "name": "P. Kochetkov",
-      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8481611.png",
+      "team": "MTL",
+      "id": 8482487,
+      "name": "J. Dobes",
+      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482487.png",
       "decision": "V",
-      "shotsAgainst": 16,
+      "shotsAgainst": 20,
       "goalsAgainst": 1,
-      "saves": 15,
-      "savePctg": ".938",
-      "pool": false
+      "saves": 19,
+      "savePctg": ".950",
+      "pool": true
      }
     ]
    },
    {
-    "id": 2026020528,
+    "id": 2026020534,
     "away": {
-     "abbrev": "CBJ",
-     "name": "Blue Jackets",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-     "record": "14-16-1",
-     "score": 1,
-     "sog": 22,
-     "color": "#002654"
+     "abbrev": "UTA",
+     "name": "Mammoth",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+     "record": "19-13-3",
+     "score": 3,
+     "sog": 18,
+     "color": "#6CACE4"
     },
     "home": {
-     "abbrev": "NYR",
-     "name": "Rangers",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-     "record": "17-14-2",
+     "abbrev": "COL",
+     "name": "Avalanche",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+     "record": "20-9-4",
      "score": 2,
-     "sog": 32,
-     "color": "#0038A8"
+     "sog": 22,
+     "color": "#6F263D"
     },
     "goals": [
      {
       "period": "1re période",
-      "time": "04:36",
+      "time": "06:27",
       "scorer": {
-       "id": 8483432,
-       "name": "L. Del Bel Belluz",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8483432.png",
-       "team": "CBJ",
-       "goalsToDate": 4,
+       "id": 8484386,
+       "name": "D. Simashev",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8484386.png",
+       "team": "UTA",
+       "goalsToDate": 8,
        "pool": false
       },
       "assists": [
        {
-        "id": 8482720,
-        "name": "M. Knies",
-        "pool": true
+        "id": 8480855,
+        "name": "J. McBain",
+        "pool": false
        },
        {
-        "id": 8475745,
-        "name": "C. Coyle",
-        "pool": false
+        "id": 8477346,
+        "name": "M. Weegar",
+        "pool": true
        }
       ],
       "awayScore": 1,
@@ -210,125 +629,172 @@
      },
      {
       "period": "2e période",
-      "time": "17:13",
+      "time": "13:21",
       "scorer": {
-       "id": 8482157,
-       "name": "W. Cuylle",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482157.png",
-       "team": "NYR",
-       "goalsToDate": 13,
+       "id": 8484386,
+       "name": "D. Simashev",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8484386.png",
+       "team": "UTA",
+       "goalsToDate": 9,
        "pool": false
       },
       "assists": [
        {
-        "id": 8476468,
-        "name": "J. Miller",
+        "id": 8482699,
+        "name": "D. Guenther",
         "pool": true
        },
        {
-        "id": 8478882,
-        "name": "V. Gavrikov",
+        "id": 8479343,
+        "name": "C. Keller",
+        "pool": true
+       }
+      ],
+      "awayScore": 2,
+      "homeScore": 0
+     },
+     {
+      "period": "2e période",
+      "time": "15:54",
+      "scorer": {
+       "id": 8478038,
+       "name": "D. Toews",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8478038.png",
+       "team": "COL",
+       "goalsToDate": 11,
+       "pool": true
+      },
+      "assists": [
+       {
+        "id": 8480069,
+        "name": "C. Makar",
+        "pool": true
+       },
+       {
+        "id": 8475172,
+        "name": "N. Kadri",
         "pool": false
        }
       ],
-      "awayScore": 1,
+      "awayScore": 2,
       "homeScore": 1
      },
      {
       "period": "3e période",
-      "time": "13:18",
+      "time": "14:10",
       "scorer": {
-       "id": 8475765,
-       "name": "V. Tarasenko",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475765.png",
-       "team": "NYR",
-       "goalsToDate": 1,
-       "pool": false
+       "id": 8475754,
+       "name": "B. Nelson",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475754.png",
+       "team": "COL",
+       "goalsToDate": 13,
+       "pool": true
       },
       "assists": [
        {
-        "id": 8476459,
-        "name": "M. Zibanejad",
-        "pool": true
+        "id": 8477476,
+        "name": "A. Lehkonen",
+        "pool": false
        },
        {
-        "id": 8482109,
-        "name": "A. Lafrenière",
+        "id": 8484258,
+        "name": "S. Malinski",
         "pool": false
        }
       ],
-      "awayScore": 1,
+      "awayScore": 2,
+      "homeScore": 2
+     },
+     {
+      "period": "Prolongation",
+      "time": "01:39",
+      "scorer": {
+       "id": 8482699,
+       "name": "D. Guenther",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8482699.png",
+       "team": "UTA",
+       "goalsToDate": 10,
+       "pool": true
+      },
+      "assists": [
+       {
+        "id": 8483431,
+        "name": "L. Cooley",
+        "pool": true
+       }
+      ],
+      "awayScore": 3,
       "homeScore": 2
      }
     ],
     "goalies": [
      {
-      "team": "CBJ",
-      "id": 8482982,
-      "name": "J. Greaves",
-      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8482982.png",
-      "decision": "D",
-      "shotsAgainst": 32,
-      "goalsAgainst": 2,
-      "saves": 30,
-      "savePctg": ".938",
-      "pool": false
-     },
-     {
-      "team": "NYR",
-      "id": 8482193,
-      "name": "D. Garand",
-      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482193.png",
+      "team": "UTA",
+      "id": 8478872,
+      "name": "K. Vejmelka",
+      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8478872.png",
       "decision": "V",
       "shotsAgainst": 22,
-      "goalsAgainst": 1,
-      "saves": 21,
-      "savePctg": ".955",
-      "pool": false
+      "goalsAgainst": 2,
+      "saves": 20,
+      "savePctg": ".909",
+      "pool": true
+     },
+     {
+      "team": "COL",
+      "id": 8475809,
+      "name": "S. Wedgewood",
+      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475809.png",
+      "decision": "",
+      "shotsAgainst": 18,
+      "goalsAgainst": 3,
+      "saves": 15,
+      "savePctg": ".833",
+      "pool": true
      }
     ]
    },
    {
-    "id": 2026020529,
+    "id": 2026020535,
     "away": {
-     "abbrev": "ANA",
-     "name": "Ducks",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-     "record": "16-16-3",
-     "score": 4,
-     "sog": 33,
-     "color": "#F47A38"
+     "abbrev": "VAN",
+     "name": "Canucks",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+     "record": "7-27-2",
+     "score": 2,
+     "sog": 31,
+     "color": "#00205B"
     },
     "home": {
-     "abbrev": "TOR",
-     "name": "Maple Leafs",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-     "record": "12-17-5",
-     "score": 3,
-     "sog": 25,
-     "color": "#00205B"
+     "abbrev": "SJS",
+     "name": "Sharks",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+     "record": "16-18-3",
+     "score": 5,
+     "sog": 24,
+     "color": "#006D75"
     },
     "goals": [
      {
       "period": "1re période",
-      "time": "19:11",
+      "time": "01:50",
       "scorer": {
-       "id": 8479318,
-       "name": "A. Matthews",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8479318.png",
-       "team": "TOR",
-       "goalsToDate": 16,
-       "pool": true
+       "id": 8484152,
+       "name": "L. Cagnoni",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484152.png",
+       "team": "SJS",
+       "goalsToDate": 2,
+       "pool": false
       },
       "assists": [
        {
-        "id": 8484158,
-        "name": "E. Cowan",
+        "id": 8475200,
+        "name": "D. Orlov",
         "pool": false
        },
        {
-        "id": 8476853,
-        "name": "M. Rielly",
+        "id": 8483481,
+        "name": "C. Lund",
         "pool": false
        }
       ],
@@ -337,434 +803,158 @@
      },
      {
       "period": "1re période",
-      "time": "19:34",
+      "time": "15:20",
       "scorer": {
-       "id": 8484153,
-       "name": "L. Carlsson",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484153.png",
-       "team": "ANA",
-       "goalsToDate": 8,
-       "pool": true
-      },
-      "assists": [],
-      "awayScore": 1,
-      "homeScore": 1
-     },
-     {
-      "period": "2e période",
-      "time": "00:35",
-      "scorer": {
-       "id": 8481538,
-       "name": "J. Caulfield",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8481538.png",
-       "team": "ANA",
-       "goalsToDate": 7,
-       "pool": false
-      },
-      "assists": [],
-      "awayScore": 2,
-      "homeScore": 1
-     },
-     {
-      "period": "2e période",
-      "time": "18:26",
-      "scorer": {
-       "id": 8483445,
-       "name": "C. Gauthier",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8483445.png",
-       "team": "ANA",
-       "goalsToDate": 28,
-       "pool": true
-      },
-      "assists": [
-       {
-        "id": 8484153,
-        "name": "L. Carlsson",
-        "pool": true
-       },
-       {
-        "id": 8481605,
-        "name": "J. LaCombe",
-        "pool": true
-       }
-      ],
-      "awayScore": 3,
-      "homeScore": 1
-     },
-     {
-      "period": "3e période",
-      "time": "07:43",
-      "scorer": {
-       "id": 8486067,
-       "name": "G. McKenna",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8486067.png",
-       "team": "TOR",
-       "goalsToDate": 9,
-       "pool": true
-      },
-      "assists": [
-       {
-        "id": 8475166,
-        "name": "J. Tavares",
-        "pool": true
-       },
-       {
-        "id": 8484805,
-        "name": "B. Danford",
-        "pool": false
-       }
-      ],
-      "awayScore": 3,
-      "homeScore": 2
-     },
-     {
-      "period": "3e période",
-      "time": "09:35",
-      "scorer": {
-       "id": 8478458,
-       "name": "J. Roslovic",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8478458.png",
-       "team": "TOR",
-       "goalsToDate": 11,
-       "pool": false
-      },
-      "assists": [
-       {
-        "id": 8479442,
-        "name": "T. Stecher",
-        "pool": false
-       },
-       {
-        "id": 8475166,
-        "name": "J. Tavares",
-        "pool": true
-       }
-      ],
-      "awayScore": 3,
-      "homeScore": 3
-     },
-     {
-      "period": "3e période",
-      "time": "13:51",
-      "scorer": {
-       "id": 8484153,
-       "name": "L. Carlsson",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8484153.png",
-       "team": "ANA",
-       "goalsToDate": 9,
-       "pool": true
-      },
-      "assists": [
-       {
-        "id": 8481605,
-        "name": "J. LaCombe",
-        "pool": true
-       },
-       {
-        "id": 8483445,
-        "name": "C. Gauthier",
-        "pool": true
-       }
-      ],
-      "awayScore": 4,
-      "homeScore": 3
-     }
-    ],
-    "goalies": [
-     {
-      "team": "ANA",
-      "id": 8478024,
-      "name": "V. Husso",
-      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8478024.png",
-      "decision": "V",
-      "shotsAgainst": 25,
-      "goalsAgainst": 3,
-      "saves": 22,
-      "savePctg": ".880",
-      "pool": false
-     },
-     {
-      "team": "TOR",
-      "id": 8475683,
-      "name": "S. Bobrovsky",
-      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8475683.png",
-      "decision": "D",
-      "shotsAgainst": 33,
-      "goalsAgainst": 4,
-      "saves": 30,
-      "savePctg": ".909",
-      "pool": true
-     }
-    ]
-   },
-   {
-    "id": 2026020530,
-    "away": {
-     "abbrev": "TBL",
-     "name": "Lightning",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-     "record": "18-10-4",
-     "score": 7,
-     "sog": 31,
-     "color": "#002868"
-    },
-    "home": {
-     "abbrev": "STL",
-     "name": "Blues",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-     "record": "17-14-3",
-     "score": 2,
-     "sog": 18,
-     "color": "#002F87"
-    },
-    "goals": [
-     {
-      "period": "1re période",
-      "time": "00:58",
-      "scorer": {
-       "id": 8477404,
-       "name": "J. Guentzel",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8477404.png",
-       "team": "TBL",
-       "goalsToDate": 16,
-       "pool": true
-      },
-      "assists": [
-       {
-        "id": 8478416,
-        "name": "E. Cernak",
-        "pool": false
-       },
-       {
-        "id": 8482201,
-        "name": "G. Goncalves",
-        "pool": false
-       }
-      ],
-      "awayScore": 1,
-      "homeScore": 0
-     },
-     {
-      "period": "1re période",
-      "time": "02:25",
-      "scorer": {
-       "id": 8483516,
-       "name": "J. Snuggerud",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8483516.png",
-       "team": "STL",
-       "goalsToDate": 20,
-       "pool": true
-      },
-      "assists": [
-       {
-        "id": 8482111,
-        "name": "J. Barron",
-        "pool": false
-       },
-       {
-        "id": 8480023,
-        "name": "R. Thomas",
-        "pool": true
-       }
-      ],
-      "awayScore": 1,
-      "homeScore": 1
-     },
-     {
-      "period": "1re période",
-      "time": "08:17",
-      "scorer": {
-       "id": 8482077,
-       "name": "D. Holloway",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8482077.png",
-       "team": "STL",
-       "goalsToDate": 11,
-       "pool": false
-      },
-      "assists": [
-       {
-        "id": 8481598,
-        "name": "P. Broberg",
-        "pool": true
-       },
-       {
-        "id": 8481580,
-        "name": "C. McMichael",
-        "pool": false
-       }
-      ],
-      "awayScore": 1,
-      "homeScore": 2
-     },
-     {
-      "period": "2e période",
-      "time": "01:03",
-      "scorer": {
-       "id": 8478010,
-       "name": "B. Point",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8478010.png",
-       "team": "TBL",
-       "goalsToDate": 6,
-       "pool": true
-      },
-      "assists": [
-       {
-        "id": 8481624,
-        "name": "I. Mikheyev",
-        "pool": false
-       },
-       {
-        "id": 8474590,
-        "name": "J. Carlson",
-        "pool": true
-       }
-      ],
-      "awayScore": 2,
-      "homeScore": 2
-     },
-     {
-      "period": "2e période",
-      "time": "01:53",
-      "scorer": {
-       "id": 8474590,
-       "name": "J. Carlson",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8474590.png",
-       "team": "TBL",
-       "goalsToDate": 8,
-       "pool": true
-      },
-      "assists": [
-       {
-        "id": 8477404,
-        "name": "J. Guentzel",
-        "pool": true
-       },
-       {
-        "id": 8478010,
-        "name": "B. Point",
-        "pool": true
-       }
-      ],
-      "awayScore": 3,
-      "homeScore": 2
-     },
-     {
-      "period": "2e période",
-      "time": "07:24",
-      "scorer": {
-       "id": 8481592,
-       "name": "J. Pelletier",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481592.png",
-       "team": "TBL",
+       "id": 8474568,
+       "name": "L. Schenn",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8474568.png",
+       "team": "VAN",
        "goalsToDate": 1,
        "pool": false
       },
-      "assists": [],
-      "awayScore": 4,
-      "homeScore": 2
-     },
-     {
-      "period": "2e période",
-      "time": "19:59",
-      "scorer": {
-       "id": 8482201,
-       "name": "G. Goncalves",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482201.png",
-       "team": "TBL",
-       "goalsToDate": 3,
-       "pool": false
-      },
       "assists": [
        {
-        "id": 8478010,
-        "name": "B. Point",
-        "pool": true
+        "id": 8481024,
+        "name": "L. Karlsson",
+        "pool": false
        },
        {
-        "id": 8474590,
-        "name": "J. Carlson",
-        "pool": true
+        "id": 8482055,
+        "name": "D. O'Connor",
+        "pool": false
        }
       ],
-      "awayScore": 5,
-      "homeScore": 2
+      "awayScore": 1,
+      "homeScore": 1
      },
      {
-      "period": "3e période",
-      "time": "04:07",
+      "period": "1re période",
+      "time": "19:13",
       "scorer": {
-       "id": 8478010,
-       "name": "B. Point",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8478010.png",
-       "team": "TBL",
-       "goalsToDate": 7,
+       "id": 8484227,
+       "name": "W. Smith",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484227.png",
+       "team": "SJS",
+       "goalsToDate": 13,
        "pool": true
       },
       "assists": [
        {
-        "id": 8480426,
-        "name": "C. D'Astous",
+        "id": 8486103,
+        "name": "I. Stenberg",
         "pool": false
        },
        {
-        "id": 8482201,
-        "name": "G. Goncalves",
+        "id": 8480891,
+        "name": "M. Kesselring",
         "pool": false
        }
       ],
-      "awayScore": 6,
+      "awayScore": 1,
       "homeScore": 2
      },
      {
-      "period": "3e période",
-      "time": "09:57",
+      "period": "2e période",
+      "time": "03:57",
       "scorer": {
-       "id": 8474151,
-       "name": "R. McDonagh",
-       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8474151.png",
-       "team": "TBL",
-       "goalsToDate": 3,
+       "id": 8486103,
+       "name": "I. Stenberg",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8486103.png",
+       "team": "SJS",
+       "goalsToDate": 14,
        "pool": false
       },
       "assists": [
        {
-        "id": 8481624,
-        "name": "I. Mikheyev",
-        "pool": false
-       },
+        "id": 8484801,
+        "name": "M. Celebrini",
+        "pool": true
+       }
+      ],
+      "awayScore": 1,
+      "homeScore": 3
+     },
+     {
+      "period": "3e période",
+      "time": "04:23",
+      "scorer": {
+       "id": 8484227,
+       "name": "W. Smith",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484227.png",
+       "team": "SJS",
+       "goalsToDate": 14,
+       "pool": true
+      },
+      "assists": [
        {
-        "id": 8478416,
-        "name": "E. Cernak",
+        "id": 8484801,
+        "name": "M. Celebrini",
+        "pool": true
+       }
+      ],
+      "awayScore": 1,
+      "homeScore": 4
+     },
+     {
+      "period": "3e période",
+      "time": "17:09",
+      "scorer": {
+       "id": 8480012,
+       "name": "E. Pettersson",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480012.png",
+       "team": "VAN",
+       "goalsToDate": 7,
+       "pool": false
+      },
+      "assists": [
+       {
+        "id": 8482079,
+        "name": "M. Rossi",
         "pool": false
        }
       ],
-      "awayScore": 7,
-      "homeScore": 2
+      "awayScore": 2,
+      "homeScore": 4
+     },
+     {
+      "period": "3e période",
+      "time": "19:20",
+      "scorer": {
+       "id": 8480748,
+       "name": "K. Sherwood",
+       "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8480748.png",
+       "team": "SJS",
+       "goalsToDate": 4,
+       "pool": false
+      },
+      "assists": [],
+      "awayScore": 2,
+      "homeScore": 5
      }
     ],
     "goalies": [
      {
-      "team": "TBL",
-      "id": 8483710,
-      "name": "D. Hildeby",
-      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8483710.png",
-      "decision": "V",
-      "shotsAgainst": 18,
-      "goalsAgainst": 2,
-      "saves": 16,
-      "savePctg": ".889",
+      "team": "VAN",
+      "id": 8480947,
+      "name": "K. Lankinen",
+      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8480947.png",
+      "decision": "D",
+      "shotsAgainst": 23,
+      "goalsAgainst": 4,
+      "saves": 19,
+      "savePctg": ".826",
       "pool": false
      },
      {
-      "team": "STL",
-      "id": 8476412,
-      "name": "J. Binnington",
-      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8476412.png",
-      "decision": "D",
+      "team": "SJS",
+      "id": 8482137,
+      "name": "Y. Askarov",
+      "mugshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8482137.png",
+      "decision": "V",
       "shotsAgainst": 31,
-      "goalsAgainst": 7,
-      "saves": 25,
-      "savePctg": ".806",
+      "goalsAgainst": 2,
+      "saves": 29,
+      "savePctg": ".935",
       "pool": false
      }
     ]
@@ -772,141 +962,302 @@
   ]
  },
  "tonight": {
-  "date": "2026-12-14",
-  "label": "Lundi 14 décembre 2026",
+  "date": "2026-12-15",
+  "label": "Mardi 15 décembre 2026",
   "games": [
-   {
-    "away": {
-     "abbrev": "BUF",
-     "name": "Sabres",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-     "record": "14-13-5",
-     "score": null,
-     "sog": null,
-     "color": "#003087"
-    },
-    "home": {
-     "abbrev": "OTT",
-     "name": "Senators",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-     "record": "22-9-4",
-     "score": null,
-     "sog": null,
-     "color": "#C52032"
-    },
-    "startTime": "14 h 00",
-    "watch": [
-     "Tage Thompson",
-     "Rasmus Dahlin",
-     "Linus Ullmark",
-     "Tim Stützle"
-    ]
-   },
    {
     "away": {
      "abbrev": "FLA",
      "name": "Panthers",
      "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-     "record": "20-10-3",
+     "record": "20-10-4",
      "score": null,
      "sog": null,
      "color": "#C8102E"
     },
     "home": {
-     "abbrev": "PHI",
-     "name": "Flyers",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-     "record": "11-17-6",
+     "abbrev": "BOS",
+     "name": "Bruins",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+     "record": "18-13-1",
      "score": null,
      "sog": null,
-     "color": "#F74902"
+     "color": "#FFB81C"
     },
     "startTime": "19 h 00",
     "watch": [
      "Seth Jones",
      "Jacob Markstrom",
-     "Matvei Michkov",
-     "Trevor Zegras"
+     "Jeremy Swayman",
+     "David Pastrnak"
     ]
    },
    {
     "away": {
-     "abbrev": "EDM",
-     "name": "Oilers",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-     "record": "24-7-4",
+     "abbrev": "CGY",
+     "name": "Flames",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+     "record": "14-18-2",
      "score": null,
      "sog": null,
-     "color": "#FF4C00"
+     "color": "#C8102E"
     },
     "home": {
-     "abbrev": "MTL",
-     "name": "Canadiens",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-     "record": "16-12-6",
+     "abbrev": "BUF",
+     "name": "Sabres",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+     "record": "15-13-5",
      "score": null,
      "sog": null,
-     "color": "#AF1E2D"
+     "color": "#003087"
+    },
+    "startTime": "19 h 00",
+    "watch": [
+     "Simon Nemec",
+     "Rasmus Dahlin",
+     "Tage Thompson"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "NYR",
+     "name": "Rangers",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+     "record": "17-14-2",
+     "score": null,
+     "sog": null,
+     "color": "#0038A8"
+    },
+    "home": {
+     "abbrev": "NJD",
+     "name": "Devils",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+     "record": "25-8-0",
+     "score": null,
+     "sog": null,
+     "color": "#CE1126"
+    },
+    "startTime": "19 h 00",
+    "watch": [
+     "Adam Fox",
+     "J.T. Miller",
+     "Connor Hellebuyck",
+     "Jack Hughes"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "TBL",
+     "name": "Lightning",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+     "record": "18-10-4",
+     "score": null,
+     "sog": null,
+     "color": "#002868"
+    },
+    "home": {
+     "abbrev": "PIT",
+     "name": "Penguins",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+     "record": "13-18-2",
+     "score": null,
+     "sog": null,
+     "color": "#FCB514"
+    },
+    "startTime": "19 h 00",
+    "watch": [
+     "John Carlson",
+     "Andrei Vasilevskiy",
+     "Erik Karlsson",
+     "Evgeni Malkin"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "CAR",
+     "name": "Hurricanes",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+     "record": "25-4-3",
+     "score": null,
+     "sog": null,
+     "color": "#CE1126"
+    },
+    "home": {
+     "abbrev": "CBJ",
+     "name": "Blue Jackets",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+     "record": "14-16-1",
+     "score": null,
+     "sog": null,
+     "color": "#002654"
+    },
+    "startTime": "19 h 00",
+    "watch": [
+     "Sebastian Aho",
+     "Shayne Gostisbehere",
+     "Zach Werenski",
+     "Matthew Knies"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "LAK",
+     "name": "Kings",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+     "record": "13-15-2",
+     "score": null,
+     "sog": null,
+     "color": "#111111"
+    },
+    "home": {
+     "abbrev": "DET",
+     "name": "Red Wings",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+     "record": "10-17-5",
+     "score": null,
+     "sog": null,
+     "color": "#CE1126"
     },
     "startTime": "19 h 30",
     "watch": [
-     "Evan Bouchard",
-     "Connor McDavid",
-     "Lane Hutson",
-     "Nick Suzuki"
+     "Artemi Panarin",
+     "Brandt Clarke",
+     "Lucas Raymond",
+     "Moritz Seider"
     ]
    },
    {
     "away": {
-     "abbrev": "UTA",
-     "name": "Mammoth",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-     "record": "18-13-3",
+     "abbrev": "WPG",
+     "name": "Jets",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+     "record": "16-14-5",
      "score": null,
      "sog": null,
-     "color": "#6CACE4"
+     "color": "#041E42"
     },
     "home": {
-     "abbrev": "COL",
-     "name": "Avalanche",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-     "record": "20-9-3",
+     "abbrev": "STL",
+     "name": "Blues",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+     "record": "17-14-3",
      "score": null,
      "sog": null,
-     "color": "#6F263D"
+     "color": "#002F87"
     },
-    "startTime": "21 h 00",
+    "startTime": "20 h 00",
     "watch": [
-     "Karel Vejmelka",
-     "Mikhail Sergachev",
-     "Cale Makar",
-     "Devon Toews"
+     "Kyle Connor",
+     "Gabriel Vilardi",
+     "Joel Hofer",
+     "Philip Broberg"
     ]
    },
    {
     "away": {
-     "abbrev": "VAN",
-     "name": "Canucks",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-     "record": "7-26-2",
+     "abbrev": "SEA",
+     "name": "Kraken",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+     "record": "14-13-4",
+     "score": null,
+     "sog": null,
+     "color": "#001628"
+    },
+    "home": {
+     "abbrev": "NSH",
+     "name": "Predators",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+     "record": "17-9-7",
+     "score": null,
+     "sog": null,
+     "color": "#FFB81C"
+    },
+    "startTime": "20 h 00",
+    "watch": [
+     "Jared McCann",
+     "Roman Josi",
+     "Steven Stamkos"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "TOR",
+     "name": "Maple Leafs",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+     "record": "12-17-5",
      "score": null,
      "sog": null,
      "color": "#00205B"
     },
     "home": {
-     "abbrev": "SJS",
-     "name": "Sharks",
-     "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-     "record": "15-18-3",
+     "abbrev": "MIN",
+     "name": "Wild",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+     "record": "22-7-6",
      "score": null,
      "sog": null,
-     "color": "#006D75"
+     "color": "#154734"
     },
-    "startTime": "22 h 00",
+    "startTime": "20 h 00",
     "watch": [
-     "Filip Hronek",
-     "Macklin Celebrini",
-     "Will Smith"
+     "Auston Matthews",
+     "Darren Raddysh",
+     "Quinn Hughes",
+     "Jesper Wallstedt"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "NYI",
+     "name": "Islanders",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+     "record": "14-11-7",
+     "score": null,
+     "sog": null,
+     "color": "#00539B"
+    },
+    "home": {
+     "abbrev": "UTA",
+     "name": "Mammoth",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+     "record": "19-13-3",
+     "score": null,
+     "sog": null,
+     "color": "#6CACE4"
+    },
+    "startTime": "21 h 00",
+    "watch": [
+     "Matthew Schaefer",
+     "Ilya Sorokin",
+     "Karel Vejmelka",
+     "Mikhail Sergachev"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "WSH",
+     "name": "Capitals",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+     "record": "17-13-0",
+     "score": null,
+     "sog": null,
+     "color": "#C8102E"
+    },
+    "home": {
+     "abbrev": "DAL",
+     "name": "Stars",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+     "record": "20-9-2",
+     "score": null,
+     "sog": null,
+     "color": "#006847"
+    },
+    "startTime": "21 h 30",
+    "watch": [
+     "Cole Hutson",
+     "Logan Thompson",
+     "Jake Oettinger",
+     "Mikko Rantanen"
     ]
    }
   ]
