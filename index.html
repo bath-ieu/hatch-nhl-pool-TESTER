@@ -575,6 +575,12 @@ th { color: #75828f; font-weight: 700; text-transform: uppercase; font-size: 0.7
 .compare-diff-bar-fill.compare-diff-pos { background: #22c55e; border-radius: 0 999px 999px 0; }
 .compare-diff-bar-fill.compare-diff-neg { background: #ef4444; border-radius: 999px 0 0 999px; }
 .compare-diff-bar-fill.compare-diff-zero { background: #94a3b8; border-radius: 999px; }
+.trade-subline { display: block; margin-top: 2px; color: #75828f; font-size: 0.72rem; font-weight: 650; line-height: 1.25; }
+.trade-frozen-strip { margin: -6px 0 14px; padding: 9px 11px; border-radius: 12px; background: rgba(234,88,12,.10); border: 1px solid rgba(234,88,12,.25); color: #7c2d12; font-size: 0.82rem; }
+.trade-frozen-row { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+.trade-frozen-row + .trade-frozen-row { margin-top: 5px; padding-top: 5px; border-top: 1px solid rgba(234,88,12,.18); }
+.trade-frozen-row b { color: #9a3412; }
+.trade-frozen-row span:last-child { font-weight: 900; white-space: nowrap; }
 
 /* ===== Top 5 Joueurs ===== */
 #advancedView { display: none; padding-top: 8px; }
@@ -2041,6 +2047,25 @@ function formatPtsLast(pts) {
   return '<span class="pts-last">+' + pts + ' pts</span>';
 }
 
+// Option D : le nouveau joueur reste dans sa grappe avec 🔄, tandis que
+// l'ancien joueur est résumé sous la catégorie avec ses points figés.
+function tradeReplacementSubline(skaters, i) {
+  const current = (skaters || [])[i];
+  const old = (skaters || [])[i - 1];
+  if (!current || !current.is_trade_new || !old || !old.is_trade_old) return '';
+  return '<span class="trade-subline">Remplace ' + (old.name || '') + ' · ' + (old.points || 0) + ' pts figés inclus</span>';
+}
+
+function frozenTradeStrip(skaters) {
+  const oldPlayers = (skaters || []).filter(s => s && s.is_trade_old);
+  if (!oldPlayers.length) return '';
+  return '<div class="trade-frozen-strip">' + oldPlayers.map(old =>
+    '<div class="trade-frozen-row"><span><b>Points figés inclus :</b> ' + (old.name || '') +
+    ' · ' + (old.goals || 0) + ' B / ' + (old.assists || 0) + ' P</span><span>' +
+    (old.points || 0) + ' pts</span></div>'
+  ).join('') + '</div>';
+}
+
 function renderLeaderboard(list) {
   const container = document.getElementById('leaderboard');
   container.innerHTML = '';
@@ -2063,20 +2088,20 @@ function renderLeaderboard(list) {
       ? '<div class="hier-total">+' + hierTotal + ' pts hier</div>'
       : '';
 
-    let skatersHtml = p.skaters.map(s => {
+    let skatersHtml = p.skaters.map((s, i, skaters) => {
+      if (s.is_trade_old) return '';
       const displayPos = (s.position === 'D') ? 'D' : 'A';
-      const nameHtml = s.is_trade_old
-        ? '<b style="color:#ea580c;">' + (s.name || '') + ' 🔄</b>'
-        : (s.is_trade_new
-          ? '<b>' + (s.name || '') + ' 🔄</b>'
-          : '<b>' + (s.name || '') + '</b>');
+      const nameHtml = s.is_trade_new
+        ? '<b>' + (s.name || '') + ' 🔄</b>'
+        : '<b>' + (s.name || '') + '</b>';
       return '<tr>' +
-        '<td>' + nameHtml + ' <span class="badge">' + displayPos + '</span></td>' +
+        '<td>' + nameHtml + ' <span class="badge">' + displayPos + '</span>' + tradeReplacementSubline(skaters, i) + '</td>' +
         '<td>' + (s.goals || 0) + ' B / ' + (s.assists || 0) + ' P</td>' +
         '<td><b>' + (s.points || 0) + ' pts</b></td>' +
         '<td>' + formatPtsLast(s.pts_last) + '</td>' +
         '</tr>';
     }).join('');
+    const frozenStripHtml = frozenTradeStrip(p.skaters);
 
     let goaliesHtml = p.goalies.map(g => {
       return '<tr>' +
@@ -2141,7 +2166,7 @@ function renderLeaderboard(list) {
       '<div class="details" id="details-' + detailId + '">' +
         hierTotalHtml +
         '<div class="section-title">Attaquants & Défenseurs</div>' +
-        '<table><thead><tr><th>Joueur</th><th>Statistiques</th><th>Points</th><th>Hier</th></tr></thead><tbody>' + skatersHtml + '</tbody></table>' +
+        '<table><thead><tr><th>Joueur</th><th>Statistiques</th><th>Points</th><th>Hier</th></tr></thead><tbody>' + skatersHtml + '</tbody></table>' + frozenStripHtml +
         '<div class="section-title">Gardiens</div>' +
         '<table><thead><tr><th>Gardien</th><th>Statistiques</th><th>Points</th><th>Hier</th></tr></thead><tbody>' + goaliesHtml + '</tbody></table>' +
         '<div class="section-title">Équipes</div>' +
@@ -2463,16 +2488,57 @@ function updateCompareUI() {
 
   const getWinnerClass = (v1, v2) => v1 > v2 ? 'compare-winner' : '';
 
+  // Regroupe l'ancien et le nouveau joueur d'un échange dans une seule
+  // grappe. Sans cela, la ligne supplémentaire décalerait toutes les
+  // comparaisons suivantes dans la colonne Écart.
+  const buildCompareCategory = (entries) => {
+    const slots = [];
+    const slotIndexByEntry = [];
+    const showDiffByEntry = [];
+    (entries || []).forEach((entry, i) => {
+      const next = (entries || [])[i + 1];
+      const previous = (entries || [])[i - 1];
+      if (entry && entry.is_trade_old && next && next.is_trade_new) {
+        const slotIndex = slots.length;
+        slots.push((entry.points || 0) + (next.points || 0));
+        slotIndexByEntry[i] = slotIndex;
+        showDiffByEntry[i] = false;
+        slotIndexByEntry[i + 1] = slotIndex;
+        showDiffByEntry[i + 1] = true;
+      } else if (!(entry && entry.is_trade_new && previous && previous.is_trade_old)) {
+        slotIndexByEntry[i] = slots.length;
+        showDiffByEntry[i] = true;
+        slots.push((entry || {}).points || 0);
+      }
+    });
+    return { slots, slotIndexByEntry, showDiffByEntry };
+  };
+
+  const buildCompareData = (u) => ({
+    skaters: buildCompareCategory(u.skaters),
+    goalies: buildCompareCategory(u.goalies),
+    teams: buildCompareCategory(u.teams)
+  });
+  const compareData1 = buildCompareData(u1);
+  const compareData2 = buildCompareData(u2);
+
   // Échelle commune aux deux alignements : le plus grand écart absolu
   // remplit exactement une moitié de la barre, à gauche ou à droite du 0.
   const maxAbsDiff = Math.max(1, ...['skaters', 'goalies', 'teams'].flatMap(cat => {
-    const a = u1[cat] || [];
-    const b = u2[cat] || [];
+    const a = compareData1[cat].slots;
+    const b = compareData2[cat].slots;
     return Array.from({ length: Math.max(a.length, b.length) }, (_, i) =>
-      Math.abs(((a[i] || {}).points || 0) - ((b[i] || {}).points || 0)));
+      Math.abs((a[i] || 0) - (b[i] || 0)));
   }));
 
-  const formatCompareDiff = (diff) => {
+  const formatCompareDiff = (diff, showDiff = true) => {
+    if (!showDiff) {
+      return '<td class="compare-diff-cell compare-diff-zero">' +
+        '<span class="compare-diff-bar-wrap">' +
+        '<span class="compare-diff-bar-num">—</span>' +
+        '<span class="compare-diff-bar-track"></span>' +
+        '</span></td>';
+    }
     const diffClass = diff > 0 ? 'compare-diff-pos' : (diff < 0 ? 'compare-diff-neg' : 'compare-diff-zero');
     const label = diff > 0 ? '+' + diff : String(diff);
     const width = diff === 0 ? 5 : Math.max(2, Math.abs(diff) / maxAbsDiff * 50);
@@ -2484,28 +2550,36 @@ function updateCompareUI() {
       '</span></td>';
   };
 
-  const renderRosterList = (u, opponent) => {
-    let skatersHtml = (u.skaters || []).map((s, i) => {
+  const formatCompareEntryDiff = (cat, i, uCompare, opponentCompare) => {
+    const slotIndex = uCompare[cat].slotIndexByEntry[i];
+    return formatCompareDiff(
+      uCompare[cat].slots[slotIndex] - (opponentCompare[cat].slots[slotIndex] || 0),
+      uCompare[cat].showDiffByEntry[i]
+    );
+  };
+
+  const renderRosterList = (u, uCompare, opponentCompare) => {
+    let skatersHtml = (u.skaters || []).map((s, i, skaters) => {
+      if (s.is_trade_old) return '';
       const displayPos = (s.position === 'D') ? 'D' : 'A';
-      const nameHtml = s.is_trade_old
-        ? '<b style="color:#ea580c;">' + (s.name || '') + ' 🔄</b>'
-        : (s.is_trade_new
-          ? '<b>' + (s.name || '') + ' 🔄</b>'
-          : '<b>' + (s.name || '') + '</b>');
+      const nameHtml = s.is_trade_new
+        ? '<b>' + (s.name || '') + ' 🔄</b>'
+        : '<b>' + (s.name || '') + '</b>';
       return '<tr>' +
-        '<td>' + nameHtml + ' <span class="badge">' + displayPos + '</span></td>' +
+        '<td>' + nameHtml + ' <span class="badge">' + displayPos + '</span>' + tradeReplacementSubline(skaters, i) + '</td>' +
         '<td>' + (s.goals || 0) + ' B / ' + (s.assists || 0) + ' P</td>' +
         '<td><b>' + (s.points || 0) + ' pts</b></td>' +
-        formatCompareDiff((s.points || 0) - (((opponent.skaters || [])[i] || {}).points || 0)) +
+        formatCompareEntryDiff('skaters', i, uCompare, opponentCompare) +
         '</tr>';
     }).join('');
+    const frozenStripHtml = frozenTradeStrip(u.skaters);
 
     let goaliesHtml = (u.goalies || []).map((g, i) => {
       return '<tr>' +
         '<td><b>' + (g.name || '') + '</b> <span class="badge">G</span></td>' +
         '<td>' + (g.wins || 0) + ' V / ' + (g.shutouts || 0) + ' BL / ' + (g.otLosses || 0) + ' DP</td>' +
         '<td><b>' + (g.points || 0) + ' pts</b></td>' +
-        formatCompareDiff((g.points || 0) - (((opponent.goalies || [])[i] || {}).points || 0)) +
+        formatCompareEntryDiff('goalies', i, uCompare, opponentCompare) +
         '</tr>';
     }).join('');
 
@@ -2514,13 +2588,13 @@ function updateCompareUI() {
         '<td><b>' + (t.name || '') + '</b> (' + (t.abbrev || '') + ')</td>' +
         '<td>' + (t.reg_wins || 0) + ' VR / ' + (t.ot_wins || 0) + ' VP / ' + (t.ot_losses || 0) + ' DP</td>' +
         '<td><b>' + (t.points || 0) + ' pts</b></td>' +
-        formatCompareDiff((t.points || 0) - (((opponent.teams || [])[i] || {}).points || 0)) +
+        formatCompareEntryDiff('teams', i, uCompare, opponentCompare) +
         '</tr>';
     }).join('');
 
     return `
       <div class="section-title" style="margin-top:0;">Attaquants & Défenseurs</div>
-      <table class="compare-roster-table"><thead><tr><th>Joueur</th><th>Statistiques</th><th>Points</th><th>Écart</th></tr></thead><tbody>${skatersHtml}</tbody></table>
+      <table class="compare-roster-table"><thead><tr><th>Joueur</th><th>Statistiques</th><th>Points</th><th>Écart</th></tr></thead><tbody>${skatersHtml}</tbody></table>${frozenStripHtml}
       <div class="section-title">Gardiens</div>
       <table class="compare-roster-table"><thead><tr><th>Gardien</th><th>Statistiques</th><th>Points</th><th>Écart</th></tr></thead><tbody>${goaliesHtml}</tbody></table>
       <div class="section-title">Équipes</div>
@@ -2572,14 +2646,14 @@ function updateCompareUI() {
           <span class="orange-team-name" style="font-size:0.95rem;">${TEAM_NAMES[u1.name] || u1.name}</span><br>
           <span class="gray-user-name" style="font-size:0.78rem;">${u1.name}</span>
         </div>
-        ${renderRosterList(u1, u2)}
+        ${renderRosterList(u1, compareData1, compareData2)}
       </div>
       <div class="roster-column">
         <div class="roster-column-header">
           <span class="orange-team-name" style="font-size:0.95rem;">${TEAM_NAMES[u2.name] || u2.name}</span><br>
           <span class="gray-user-name" style="font-size:0.78rem;">${u2.name}</span>
         </div>
-        ${renderRosterList(u2, u1)}
+        ${renderRosterList(u2, compareData2, compareData1)}
       </div>
     </div>
   `;
