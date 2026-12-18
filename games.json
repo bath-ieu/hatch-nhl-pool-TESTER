@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:39:47.235921+00:00",
+ "generated_at": "2026-12-18T21:37:24.755829+00:00",
  "yesterday": {
   "date": "2026-12-17",
   "label": "Jeudi 17 décembre 2026",
@@ -1456,18 +1456,18 @@
      "abbrev": "CHI",
      "name": "Blackhawks",
      "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-     "record": "12-20-2",
-     "score": 0,
-     "sog": 4,
+     "record": "13-20-2",
+     "score": 5,
+     "sog": 30,
      "color": "#CF0A2C"
     },
     "home": {
      "abbrev": "OTT",
      "name": "Senators",
      "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-     "record": "22-9-5",
-     "score": 0,
-     "sog": 7,
+     "record": "22-10-5",
+     "score": 1,
+     "sog": 23,
      "color": "#C52032"
     },
     "startTime": "13 h 00",
