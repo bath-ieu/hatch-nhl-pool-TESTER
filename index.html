@@ -2047,23 +2047,27 @@ function formatPtsLast(pts) {
   return '<span class="pts-last">+' + pts + ' pts</span>';
 }
 
-// Option D : le nouveau joueur reste dans sa grappe avec 🔄, tandis que
-// l'ancien joueur est résumé sous la catégorie avec ses points figés.
-function tradeReplacementSubline(skaters, i) {
-  const current = (skaters || [])[i];
-  const old = (skaters || [])[i - 1];
+// Option D : le nouveau joueur ou la nouvelle équipe reste dans sa grappe
+// avec 🔄, tandis que l'ancien est résumé sous la catégorie, points figés.
+function tradeReplacementSubline(entries, i) {
+  const current = (entries || [])[i];
+  const old = (entries || [])[i - 1];
   if (!current || !current.is_trade_new || !old || !old.is_trade_old) return '';
   return '<span class="trade-subline">Remplace ' + (old.name || '') + ' · ' + (old.points || 0) + ' pts figés inclus</span>';
 }
 
-function frozenTradeStrip(skaters) {
-  const oldPlayers = (skaters || []).filter(s => s && s.is_trade_old);
-  if (!oldPlayers.length) return '';
-  return '<div class="trade-frozen-strip">' + oldPlayers.map(old =>
-    '<div class="trade-frozen-row"><span><b>Points figés inclus :</b> ' + (old.name || '') +
-    ' · ' + (old.goals || 0) + ' B / ' + (old.assists || 0) + ' P</span><span>' +
-    (old.points || 0) + ' pts</span></div>'
-  ).join('') + '</div>';
+function frozenTradeStrip(entries) {
+  const oldEntries = (entries || []).filter(s => s && s.is_trade_old);
+  if (!oldEntries.length) return '';
+  return '<div class="trade-frozen-strip">' + oldEntries.map(old => {
+    const stats = old.position === 'G'
+      ? (old.wins || 0) + ' V / ' + (old.shutouts || 0) + ' BL / ' + (old.otLosses || 0) + ' DP'
+      : (old.reg_wins !== undefined || old.ot_wins !== undefined || old.ot_losses !== undefined)
+        ? (old.reg_wins || 0) + ' VR / ' + (old.ot_wins || 0) + ' VP / ' + (old.ot_losses || 0) + ' DP'
+        : (old.goals || 0) + ' B / ' + (old.assists || 0) + ' P';
+    return '<div class="trade-frozen-row"><span><b>Points figés inclus :</b> ' + (old.name || '') +
+      ' · ' + stats + '</span><span>' + (old.points || 0) + ' pts</span></div>';
+  }).join('') + '</div>';
 }
 
 function renderLeaderboard(list) {
@@ -2103,23 +2107,33 @@ function renderLeaderboard(list) {
     }).join('');
     const frozenStripHtml = frozenTradeStrip(p.skaters);
 
-    let goaliesHtml = p.goalies.map(g => {
+    let goaliesHtml = p.goalies.map((g, i, goalies) => {
+      if (g.is_trade_old) return '';
+      const nameHtml = g.is_trade_new
+        ? '<b>' + (g.name || '') + ' 🔄</b>'
+        : '<b>' + (g.name || '') + '</b>';
       return '<tr>' +
-        '<td><b>' + (g.name || '') + '</b> <span class="badge">G</span></td>' +
+        '<td>' + nameHtml + ' <span class="badge">G</span>' + tradeReplacementSubline(goalies, i) + '</td>' +
         '<td>' + (g.wins || 0) + ' V / ' + (g.shutouts || 0) + ' BL / ' + (g.otLosses || 0) + ' DP</td>' +
         '<td><b>' + (g.points || 0) + ' pts</b></td>' +
         '<td>' + formatPtsLast(g.pts_last) + '</td>' +
         '</tr>';
     }).join('');
+    const frozenGoalieStripHtml = frozenTradeStrip(p.goalies);
 
-    let teamsHtml = p.teams.map(t => {
+    let teamsHtml = p.teams.map((t, i, teams) => {
+      if (t.is_trade_old) return '';
+      const nameHtml = t.is_trade_new
+        ? '<b>' + (t.name || '') + ' 🔄</b>'
+        : '<b>' + (t.name || '') + '</b>';
       return '<tr>' +
-        '<td><b>' + (t.name || '') + '</b> (' + (t.abbrev || '') + ')</td>' +
+        '<td>' + nameHtml + ' (' + (t.abbrev || '') + ')' + tradeReplacementSubline(teams, i) + '</td>' +
         '<td>' + (t.reg_wins || 0) + ' VR / ' + (t.ot_wins || 0) + ' VP / ' + (t.ot_losses || 0) + ' DP</td>' +
         '<td><b>' + (t.points || 0) + ' pts</b></td>' +
         '<td>' + formatPtsLast(t.pts_last) + '</td>' +
         '</tr>';
     }).join('');
+    const frozenTeamStripHtml = frozenTradeStrip(p.teams);
 
     let trendHtml = '<span class="trend-arrow same"></span>';
     if (p.trend === 'up') trendHtml = '<span class="trend-arrow up" title="En hausse">▲</span>';
@@ -2168,9 +2182,9 @@ function renderLeaderboard(list) {
         '<div class="section-title">Attaquants & Défenseurs</div>' +
         '<table><thead><tr><th>Joueur</th><th>Statistiques</th><th>Points</th><th>Hier</th></tr></thead><tbody>' + skatersHtml + '</tbody></table>' + frozenStripHtml +
         '<div class="section-title">Gardiens</div>' +
-        '<table><thead><tr><th>Gardien</th><th>Statistiques</th><th>Points</th><th>Hier</th></tr></thead><tbody>' + goaliesHtml + '</tbody></table>' +
+        '<table><thead><tr><th>Gardien</th><th>Statistiques</th><th>Points</th><th>Hier</th></tr></thead><tbody>' + goaliesHtml + '</tbody></table>' + frozenGoalieStripHtml +
         '<div class="section-title">Équipes</div>' +
-        '<table><thead><tr><th>Équipe</th><th>Statistiques</th><th>Points</th><th>Hier</th></tr></thead><tbody>' + teamsHtml + '</tbody></table>' +
+        '<table><thead><tr><th>Équipe</th><th>Statistiques</th><th>Points</th><th>Hier</th></tr></thead><tbody>' + teamsHtml + '</tbody></table>' + frozenTeamStripHtml +
       '</div>';
 
     container.appendChild(card);
@@ -2574,31 +2588,41 @@ function updateCompareUI() {
     }).join('');
     const frozenStripHtml = frozenTradeStrip(u.skaters);
 
-    let goaliesHtml = (u.goalies || []).map((g, i) => {
+    let goaliesHtml = (u.goalies || []).map((g, i, goalies) => {
+      if (g.is_trade_old) return '';
+      const nameHtml = g.is_trade_new
+        ? '<b>' + (g.name || '') + ' 🔄</b>'
+        : '<b>' + (g.name || '') + '</b>';
       return '<tr>' +
-        '<td><b>' + (g.name || '') + '</b> <span class="badge">G</span></td>' +
+        '<td>' + nameHtml + ' <span class="badge">G</span>' + tradeReplacementSubline(goalies, i) + '</td>' +
         '<td>' + (g.wins || 0) + ' V / ' + (g.shutouts || 0) + ' BL / ' + (g.otLosses || 0) + ' DP</td>' +
         '<td><b>' + (g.points || 0) + ' pts</b></td>' +
         formatCompareEntryDiff('goalies', i, uCompare, opponentCompare) +
         '</tr>';
     }).join('');
+    const frozenGoalieStripHtml = frozenTradeStrip(u.goalies);
 
-    let teamsHtml = (u.teams || []).map((t, i) => {
+    let teamsHtml = (u.teams || []).map((t, i, teams) => {
+      if (t.is_trade_old) return '';
+      const nameHtml = t.is_trade_new
+        ? '<b>' + (t.name || '') + ' 🔄</b>'
+        : '<b>' + (t.name || '') + '</b>';
       return '<tr>' +
-        '<td><b>' + (t.name || '') + '</b> (' + (t.abbrev || '') + ')</td>' +
+        '<td>' + nameHtml + ' (' + (t.abbrev || '') + ')' + tradeReplacementSubline(teams, i) + '</td>' +
         '<td>' + (t.reg_wins || 0) + ' VR / ' + (t.ot_wins || 0) + ' VP / ' + (t.ot_losses || 0) + ' DP</td>' +
         '<td><b>' + (t.points || 0) + ' pts</b></td>' +
         formatCompareEntryDiff('teams', i, uCompare, opponentCompare) +
         '</tr>';
     }).join('');
+    const frozenTeamStripHtml = frozenTradeStrip(u.teams);
 
     return `
       <div class="section-title" style="margin-top:0;">Attaquants & Défenseurs</div>
       <table class="compare-roster-table"><thead><tr><th>Joueur</th><th>Statistiques</th><th>Points</th><th>Écart</th></tr></thead><tbody>${skatersHtml}</tbody></table>${frozenStripHtml}
       <div class="section-title">Gardiens</div>
-      <table class="compare-roster-table"><thead><tr><th>Gardien</th><th>Statistiques</th><th>Points</th><th>Écart</th></tr></thead><tbody>${goaliesHtml}</tbody></table>
+      <table class="compare-roster-table"><thead><tr><th>Gardien</th><th>Statistiques</th><th>Points</th><th>Écart</th></tr></thead><tbody>${goaliesHtml}</tbody></table>${frozenGoalieStripHtml}
       <div class="section-title">Équipes</div>
-      <table class="compare-roster-table"><thead><tr><th>Équipe</th><th>Statistiques</th><th>Points</th><th>Écart</th></tr></thead><tbody>${teamsHtml}</tbody></table>
+      <table class="compare-roster-table"><thead><tr><th>Équipe</th><th>Statistiques</th><th>Points</th><th>Écart</th></tr></thead><tbody>${teamsHtml}</tbody></table>${frozenTeamStripHtml}
     `;
   };
 
