@@ -1,13 +1,309 @@
 {
- "generated_at": "2026-12-25T08:13:38.729060+00:00",
+ "generated_at": "2026-12-26T08:13:48.209622+00:00",
  "yesterday": {
-  "date": "2026-12-24",
-  "label": "Jeudi 24 décembre 2026",
-  "games": []
- },
- "tonight": {
   "date": "2026-12-25",
   "label": "Vendredi 25 décembre 2026",
   "games": []
+ },
+ "tonight": {
+  "date": "2026-12-26",
+  "label": "Samedi 26 décembre 2026",
+  "games": [
+   {
+    "away": {
+     "abbrev": "TBL",
+     "name": "Lightning",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+     "record": "20-12-5",
+     "score": null,
+     "sog": null,
+     "color": "#002868"
+    },
+    "home": {
+     "abbrev": "FLA",
+     "name": "Panthers",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+     "record": "21-11-5",
+     "score": null,
+     "sog": null,
+     "color": "#C8102E"
+    },
+    "startTime": "18 h 00",
+    "watch": [
+     "John Carlson",
+     "Jake Guentzel",
+     "Seth Jones",
+     "Jacob Markstrom"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "NYI",
+     "name": "Islanders",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+     "record": "18-12-7",
+     "score": null,
+     "sog": null,
+     "color": "#00539B"
+    },
+    "home": {
+     "abbrev": "BOS",
+     "name": "Bruins",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+     "record": "19-17-1",
+     "score": null,
+     "sog": null,
+     "color": "#FFB81C"
+    },
+    "startTime": "19 h 00",
+    "watch": [
+     "Matthew Schaefer",
+     "Ilya Sorokin",
+     "Jeremy Swayman",
+     "Charlie McAvoy"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "NJD",
+     "name": "Devils",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+     "record": "27-11-0",
+     "score": null,
+     "sog": null,
+     "color": "#CE1126"
+    },
+    "home": {
+     "abbrev": "BUF",
+     "name": "Sabres",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+     "record": "19-13-5",
+     "score": null,
+     "sog": null,
+     "color": "#003087"
+    },
+    "startTime": "19 h 00",
+    "watch": [
+     "Connor Hellebuyck",
+     "Jack Hughes",
+     "Rasmus Dahlin",
+     "Tage Thompson"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "TOR",
+     "name": "Maple Leafs",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+     "record": "12-21-6",
+     "score": null,
+     "sog": null,
+     "color": "#00205B"
+    },
+    "home": {
+     "abbrev": "MTL",
+     "name": "Canadiens",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+     "record": "18-12-8",
+     "score": null,
+     "sog": null,
+     "color": "#AF1E2D"
+    },
+    "startTime": "19 h 00",
+    "watch": [
+     "Auston Matthews",
+     "Darren Raddysh",
+     "Lane Hutson",
+     "Nick Suzuki"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "PIT",
+     "name": "Penguins",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+     "record": "15-19-3",
+     "score": null,
+     "sog": null,
+     "color": "#FCB514"
+    },
+    "home": {
+     "abbrev": "CAR",
+     "name": "Hurricanes",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+     "record": "27-6-3",
+     "score": null,
+     "sog": null,
+     "color": "#CE1126"
+    },
+    "startTime": "19 h 00",
+    "watch": [
+     "Erik Karlsson",
+     "Evgeni Malkin",
+     "Sebastian Aho",
+     "Shayne Gostisbehere"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "DET",
+     "name": "Red Wings",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+     "record": "14-18-5",
+     "score": null,
+     "sog": null,
+     "color": "#CE1126"
+    },
+    "home": {
+     "abbrev": "NSH",
+     "name": "Predators",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+     "record": "19-10-8",
+     "score": null,
+     "sog": null,
+     "color": "#FFB81C"
+    },
+    "startTime": "19 h 00",
+    "watch": [
+     "Lucas Raymond",
+     "Moritz Seider",
+     "Roman Josi",
+     "Steven Stamkos"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "WPG",
+     "name": "Jets",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+     "record": "19-15-5",
+     "score": null,
+     "sog": null,
+     "color": "#041E42"
+    },
+    "home": {
+     "abbrev": "MIN",
+     "name": "Wild",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+     "record": "24-8-7",
+     "score": null,
+     "sog": null,
+     "color": "#154734"
+    },
+    "startTime": "19 h 00",
+    "watch": [
+     "Kyle Connor",
+     "Gabriel Vilardi",
+     "Quinn Hughes",
+     "Jesper Wallstedt"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "CBJ",
+     "name": "Blue Jackets",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+     "record": "18-17-1",
+     "score": null,
+     "sog": null,
+     "color": "#002654"
+    },
+    "home": {
+     "abbrev": "WSH",
+     "name": "Capitals",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+     "record": "19-15-0",
+     "score": null,
+     "sog": null,
+     "color": "#C8102E"
+    },
+    "startTime": "20 h 00",
+    "watch": [
+     "Zach Werenski",
+     "Matthew Knies",
+     "Cole Hutson",
+     "Logan Thompson"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "VAN",
+     "name": "Canucks",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+     "record": "8-29-2",
+     "score": null,
+     "sog": null,
+     "color": "#00205B"
+    },
+    "home": {
+     "abbrev": "CGY",
+     "name": "Flames",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+     "record": "14-20-4",
+     "score": null,
+     "sog": null,
+     "color": "#C8102E"
+    },
+    "startTime": "22 h 00",
+    "watch": [
+     "Filip Hronek",
+     "Simon Nemec"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "UTA",
+     "name": "Mammoth",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+     "record": "20-14-5",
+     "score": null,
+     "sog": null,
+     "color": "#6CACE4"
+    },
+    "home": {
+     "abbrev": "LAK",
+     "name": "Kings",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+     "record": "15-17-3",
+     "score": null,
+     "sog": null,
+     "color": "#111111"
+    },
+    "startTime": "22 h 00",
+    "watch": [
+     "Karel Vejmelka",
+     "Mikhail Sergachev",
+     "Artemi Panarin",
+     "Adrian Kempe"
+    ]
+   },
+   {
+    "away": {
+     "abbrev": "VGK",
+     "name": "Golden Knights",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+     "record": "20-9-9",
+     "score": null,
+     "sog": null,
+     "color": "#B4975A"
+    },
+    "home": {
+     "abbrev": "SJS",
+     "name": "Sharks",
+     "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+     "record": "19-18-3",
+     "score": null,
+     "sog": null,
+     "color": "#006D75"
+    },
+    "startTime": "22 h 00",
+    "watch": [
+     "Jack Eichel",
+     "Mitch Marner",
+     "Macklin Celebrini",
+     "Will Smith"
+    ]
+   }
+  ]
  }
 }
